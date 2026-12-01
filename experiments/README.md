@@ -2,16 +2,29 @@
 
 Quality experiments for Polylla 3D Face and Edge.
 
-- run_experiments.py (pending): runs each algorithm over every distribution
-  and size in data/experiments/ and writes one JSON per run to results/.
-- analysis.ipynb (pending): builds tables and figures from results/ and
-  compares them with legacy/results/ (Magdalena's original results).
+- generate_quality_meshes.py: quality meshes of the unit cube with TetGen
+  (-pq, -a); by default writes the small 43quality mesh to data/input/.
+- generate_grid_meshes.py: uniform grid meshes of the unit cube (n points
+  per axis) tetrahedralized with TetGen; by default writes the small 27grid
+  mesh to data/input/.
 - neighbor_study.py: face and edge neighbors of the single-tetrahedron
   polyhedra of PolyllaEdge (quality and random meshes, 1000-10000
   points). Writes results/neighbor_study.json.
-- generate_quality_meshes.py: quality meshes of the unit cube with TetGen
-  (-pq, -a); by default writes the small 43quality mesh to data/input/.
-- merge_comparison.py: PolyllaEdge without and with the merge phase of
-  single tetrahedra (ConvexityCriterion) on quality meshes of 1000-10000
-  points. Writes results/merge_comparison.json.
+- merge_comparison.py: PolyllaEdge (separating hanging polyhedra) without
+  the merge phase of single tetrahedra and with it, once per merge criterion
+  (convexity, largest_face, equilateral_face, kernel), on quality meshes of
+  1000-10000 points. Reports solidity, kernel ratio and edge ratio, overall
+  and by polyhedron size. Writes results/merge_comparison.json.
+- final_experiments.py: PolyllaFace (criterion are1) and PolyllaEdge
+  (separating hanging polyhedra, without and with the convexity merge) on
+  quality and grid meshes of about 1000-10000 points, with the same metrics
+  for every run and separate times for reading, building and metrics.
+  Writes results/final_experiments.json.
+- notebooks/final_experiments_analysis.ipynb (pending): tables and figures
+  built from results/final_experiments.json.
 - results/: JSON results, versioned.
+
+legacy/results/ holds Magdalena's original results. They use the same input
+meshes as her thesis, but their values do not match the tables of the thesis
+(probably another version of the code), so the baseline for Face is the rerun
+in final_experiments.py.
