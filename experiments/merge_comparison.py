@@ -46,7 +46,7 @@ def by_size(sizes, sol, ker, er):
 
 def run(mesh, criterion):
     t0 = time.time()
-    edge = PolyllaEdge(mesh, merge_criterion=criterion)
+    edge = PolyllaEdge(mesh, separate_hanging=True, merge_criterion=criterion)
     elapsed = time.time() - t0
     with contextlib.redirect_stdout(io.StringIO()) as log:
         errors = edge.validate()
@@ -70,7 +70,7 @@ def run(mesh, criterion):
         kernel_ratio_media=statistics.mean(ker), kernel_ratio_min=min(ker),
         edge_ratio_media=statistics.mean(er), edge_ratio_min=min(er),
         por_tamano=by_size(sizes, sol, ker, er),
-        errores_validate=errors, aristas_no_manifold=non_manifold,
+        errores_validate=errors, poliedros_no_manifold=non_manifold,
         unidos=edge.merged_singles, en_pareja=edge.paired_singles, sin_unir=edge.unmerged_singles,
         tiempo_s=elapsed,
     )
@@ -81,7 +81,7 @@ def report(results):
             ("tets_por_poliedro_max", "{:>6}"), ("convexos_multi", "{:>8}"), ("convexos_pct", "{:>8.1f}"),
             ("solidez_media", "{:>8.4f}"), ("solidez_min", "{:>8.4f}"), ("indice_area_media", "{:>8.4f}"),
             ("kernel_rate", "{:>7.1f}"), ("kernel_ratio_media", "{:>8.4f}"), ("edge_ratio_media", "{:>8.4f}"),
-            ("errores_validate", "{:>5}"), ("aristas_no_manifold", "{:>5}"), ("unidos", "{:>6}"),
+            ("errores_validate", "{:>5}"), ("poliedros_no_manifold", "{:>5}"), ("unidos", "{:>6}"),
             ("en_pareja", "{:>7}"), ("tiempo_s", "{:>7.1f}")]
     head = ["polys", "solos", "tet/pol", "max", "conv>1", "%conv", "sol.med", "sol.min", "area", "kern%", "ker.med", "er.med", "err", "nm",
             "unid", "pareja", "t(s)"]
@@ -115,7 +115,7 @@ if __name__ == "__main__":
         with contextlib.redirect_stdout(io.StringIO()):
             mesh = EdgeTetrahedronMesh(f"{base}.node", f"{base}.face", f"{base}.ele", f"{base}.edge")
         runs = [run(mesh, None)] + [run(mesh, c) for c in CRITERIA]
-        results.append(dict(malla=name, params={"q": 2.0, "a": vol}, puntos=mesh.n_nodes,
+        results.append(dict(malla=name, params={"q": 2.0, "a": vol, "separate_hanging": True}, puntos=mesh.n_nodes,
                             tetraedros=mesh.n_tetrahedrons, corridas=runs))
         print("listo", name, flush=True)
     with open(RESULTS, "w", encoding="utf-8") as f:

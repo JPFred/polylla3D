@@ -275,7 +275,7 @@ if __name__ == "__main__":
 
     # file can be "27uniform.1", "43quality.1", ... (quality meshes: experiments/generate_quality_meshes.py)
     file = "64uniform.1"
-    separate_hanging = False
+    separate_hanging = True
     verbose = True
     merge_criterion = ConvexityCriterion()   # None to skip the merge phase
     node_file = input_folder / f"{file}.node"
