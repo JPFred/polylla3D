@@ -65,16 +65,18 @@ class PolyllaFace(PolyllaMesh):
 #############################################################################################
 # FACE METRICS
 #############################################################################################   
+    # Area of a face, stored in face.area (half the norm of the cross product,
+    # as in calculate_area_triangle_3d)
     def area(self,face):
         v1 = self.mesh.node_list[face.v1]
         v2 = self.mesh.node_list[face.v2]
         v3 = self.mesh.node_list[face.v3]
-        
+
         #calculate the area of the triangle
         av1 = np.array([v1.x, v1.y, v1.z])
         av2 = np.array([v2.x, v2.y, v2.z])
         av3 = np.array([v3.x, v3.y, v3.z])
-        area = np.linalg.norm(np.cross(av2-av1, av3-av1))
+        area = 0.5 * np.linalg.norm(np.cross(av2-av1, av3-av1))
         face.area = area
 
     # For each tetrahedron, local index (0-3) of its face with the largest value.
