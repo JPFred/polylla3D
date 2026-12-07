@@ -2,6 +2,7 @@
 # hanging polyhedra are then separated.
 
 import sys
+import time
 from collections import Counter
 from pathlib import Path
 
@@ -24,14 +25,20 @@ class PolyllaEdge(PolyllaMesh):
     # True splits the non simple ones with Algorithm 10 (later stage)
     def __init__(self, mesh, separate_hanging=False, verbose=False, merge_criterion=None):
         super().__init__(mesh)
+        # Time of each phase in seconds (complexity study)
+        self.times = {}
+
         # Label phase
+        t0 = time.perf_counter()
         self.longest_edges = self.calculate_longest_edges()
         self.sorted_edges = self.sort_edges_by_length()
+        self.times["etiquetado"] = time.perf_counter() - t0
         if verbose:
             self.check_edge_order()
 
         # Joining phase: each edge, from longest to shortest, takes the
         # tetrahedra around it that were not used by a previous edge
+        t0 = time.perf_counter()
         self.used_tetra = [False] * mesh.n_tetrahedrons
         self.polyhedra_with_hanging = 0
         for e in self.sorted_edges:
@@ -59,14 +66,17 @@ class PolyllaEdge(PolyllaMesh):
             if verbose:
                 self.print_join_step(e, polyhedron_tetras,
                                      range(first_poly, len(self.polyhedral_mesh)))
+        self.times["union"] = time.perf_counter() - t0
 
         # Merge phase: single tetrahedra are merged into a face neighbor
         # chosen by merge_criterion (None skips this phase)
         self.merged_singles = 0      # single tetrahedra merged into another polyhedron
         self.paired_singles = 0      # merges where the target was also a single tetrahedron
         self.unmerged_singles = 0    # single tetrahedra with no valid candidate
+        t0 = time.perf_counter()
         if merge_criterion is not None:
             self.merge_single_tetrahedra(merge_criterion, verbose)
+        self.times["fusion"] = time.perf_counter() - t0
 
 #############################################################################################
 # LABEL PHASE

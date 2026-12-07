@@ -15,6 +15,7 @@ except ImportError:
     from utils import ccw_check
 
 import statistics
+import time
 import numpy as np
 import sys as sys2
 from collections import Counter
@@ -40,13 +41,22 @@ class PolyllaFace(PolyllaMesh):
             # 'are3' : self.calculate_max_aspect_ratio_e3_faces,
             'a' : self.calculate_max_area_faces
         }
+        # Time of each phase in seconds (complexity study)
+        self.times = {}
+
+        # Label phase
+        t0 = time.perf_counter()
         #self.longest_faces = self.calculate_max_area_faces()
         if(flag!='r'):
             self.calculate_area_triangle_3d()
         self.longest_faces = self.FLAGS[flag]()
         self.seed_tetra = self.calculate_seed_tetrahedrons()
         self.bitvector_frontier_faces = self.calculate_frontier_faces()
+        self.times["etiquetado"] = time.perf_counter() - t0
 
+        # Traversal phase, with the repair phase timed apart
+        t0 = time.perf_counter()
+        repair_s = 0.0
         self.visited_tetra = [False] * mesh.n_tetrahedrons
         for terminal_tetra in self.seed_tetra:
             polyhedron = []
@@ -55,12 +65,16 @@ class PolyllaFace(PolyllaMesh):
             #check if the polyhedron has barriers faces
             barrierFaces = self.count_barrierFaces(polyhedron)
             if barrierFaces > 0:
+                t1 = time.perf_counter()
                 self.repairPhase(polyhedron, polyhedron_tetras)
+                repair_s += time.perf_counter() - t1
             else:
                 poly = Polyhedron()
                 poly.tetras = polyhedron_tetras.copy()
                 poly.faces = polyhedron.copy()
                 self.polyhedral_mesh.append(poly)
+        self.times["recorrido"] = time.perf_counter() - t0 - repair_s
+        self.times["reparacion"] = repair_s
 
 #############################################################################################
 # FACE METRICS
