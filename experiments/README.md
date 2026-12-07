@@ -20,6 +20,10 @@ Quality experiments for Polylla 3D Face and Edge.
   quality and grid meshes of about 1000-10000 points, with the same metrics
   for every run and separate times for reading, building and metrics.
   Writes results/final_experiments.json.
+- complexity_study.py: build time per phase of PolyllaFace and PolyllaEdge
+  (the same three algorithms as final_experiments.py) on quality and grid
+  meshes of about 1000-50000 points, with the median of 3 repetitions, plus
+  the time to read the mesh. Writes results/complexity_study.json.
 - notebooks/final_experiments_analysis.ipynb (pending): tables and figures
   built from results/final_experiments.json.
 - results/: JSON results, versioned.
