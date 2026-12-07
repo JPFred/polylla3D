@@ -1,5 +1,6 @@
-# Generates quality meshes of the unit cube with TetGen (-pq: radius-edge
-# ratio 2.0, -a: maximum tetrahedron volume) and writes them to data/input/.
+# Generates quality meshes of the unit cube with TetGen (-pq: maximum
+# radius-edge ratio and optional minimum dihedral angle, -a: maximum
+# tetrahedron volume) and writes them to data/input/.
 
 import subprocess
 from pathlib import Path
@@ -27,11 +28,16 @@ def write_cube_poly(path):
         f.write("0\n0\n")
 
 
-def quality_mesh(name, vol, out=OUT):
+# ratio: maximum radius-edge ratio (TetGen default 2.0); angle: minimum
+# dihedral angle in degrees, or None for TetGen's default. timeout (seconds)
+# stops TetGen if it does not finish, as can happen with strict bounds.
+def quality_mesh(name, vol, out=OUT, ratio=2.0, angle=None, timeout=None):
     out.mkdir(parents=True, exist_ok=True)
     poly = out / f"{name}.poly"
     write_cube_poly(poly)
-    subprocess.run([str(TETGEN), f"-pqa{vol:.10f}fzennQ", str(poly)], check=True, capture_output=True)
+    q = f"{ratio}" if angle is None else f"{ratio}/{angle}"
+    subprocess.run([str(TETGEN), f"-pq{q}a{vol:.10f}fzennQ", str(poly)],
+                   check=True, capture_output=True, timeout=timeout)
     return out / f"{name}.1"
 
 
