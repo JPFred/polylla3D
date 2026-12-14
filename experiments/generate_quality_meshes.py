@@ -6,7 +6,9 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TETGEN = ROOT / "tetgen" / "build" / "tetgen.exe"
+TETGEN = ROOT / "tetgen" / "build" / "tetgen.exe"          # TetGen 1.6
+TETGEN_151 = ROOT / "tetgen151" / "build" / "tetgen.exe"   # TetGen 1.5.1
+TETGEN_HSI = ROOT / "tetgen151_2" / "build" / "tetgen.exe" # development version from Hang Si (1.5.2 / 1.6)
 OUT = ROOT / "data" / "input"
 
 # name: maximum tetrahedron volume (-a). The name has no dots: TetGen cuts it at the first '.'
@@ -31,12 +33,14 @@ def write_cube_poly(path):
 # ratio: maximum radius-edge ratio (TetGen default 2.0); angle: minimum
 # dihedral angle in degrees, or None for TetGen's default. timeout (seconds)
 # stops TetGen if it does not finish, as can happen with strict bounds.
-def quality_mesh(name, vol, out=OUT, ratio=2.0, angle=None, timeout=None):
+# tetgen: executable to use. Default 1.5.1, the version chosen for the
+# experiments: unlike 1.6 it meets the dihedral angle bound in every tetrahedron.
+def quality_mesh(name, vol, out=OUT, ratio=2.0, angle=None, timeout=None, tetgen=TETGEN_151):
     out.mkdir(parents=True, exist_ok=True)
     poly = out / f"{name}.poly"
     write_cube_poly(poly)
     q = f"{ratio}" if angle is None else f"{ratio}/{angle}"
-    subprocess.run([str(TETGEN), f"-pq{q}a{vol:.10f}fzennQ", str(poly)],
+    subprocess.run([str(tetgen), f"-pq{q}a{vol:.10f}fzennQ", str(poly)],
                    check=True, capture_output=True, timeout=timeout)
     return out / f"{name}.1"
 

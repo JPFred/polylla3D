@@ -13,3 +13,7 @@ data/test_cases/
 
 # Binaries
 legacy/notebooks/kernel
+tetgen151/build/
+
+# TetGen development version from Hang Si (compared and discarded, kept locally)
+tetgen151_2/
