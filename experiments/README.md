@@ -26,19 +26,9 @@ Quality experiments for Polylla 3D Face and Edge.
   the time to read the mesh. Writes results/complexity_study.json.
 - notebooks/final_experiments_analysis.ipynb (pending): tables and figures
   built from results/final_experiments.json.
-<<<<<<< Updated upstream
-=======
-- compare_tetgen_versions.py: TetGen 1.6 (tetgen/), 1.5.1 (tetgen151/) and
-  a development version from Hang Si (tetgen151_2/) on the same quality
-  parameters (radius-edge ratio 1.5 and 2.0, minimum dihedral angle
-  none/10/20, three maximum volumes): whether TetGen finishes, mesh size,
-  real tetrahedron quality and volume range. Writes
-  results/tetgen_versions.json. 25 and 30 degrees were dropped: no version
-  finishes with them.
 - generate_test_cases.py: small controlled test cases with a known
   expected result (for now, a hexagonal bipyramid with a barrier face that
   Face must repair into 2 polyhedra). Writes to data/test_cases/.
->>>>>>> Stashed changes
 - results/: JSON results, versioned.
 
 legacy/results/ holds Magdalena's original results. They use the same input
