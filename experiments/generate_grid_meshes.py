@@ -5,8 +5,9 @@
 import subprocess
 from pathlib import Path
 
+from generate_quality_meshes import TETGEN_151 as TETGEN   # same TetGen version as the quality meshes
+
 ROOT = Path(__file__).resolve().parent.parent
-TETGEN = ROOT / "tetgen" / "build" / "tetgen.exe"
 OUT = ROOT / "data" / "input"
 
 # name: points per axis (n**3 points). The name has no dots: TetGen cuts it at the first '.'
