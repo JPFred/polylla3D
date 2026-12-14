@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 TETGEN = ROOT / "tetgen" / "build" / "tetgen.exe"          # TetGen 1.6
 TETGEN_151 = ROOT / "tetgen151" / "build" / "tetgen.exe"   # TetGen 1.5.1
+TETGEN_HSI = ROOT / "tetgen151_2" / "build" / "tetgen.exe" # development version from Hang Si (1.5.2 / 1.6)
 OUT = ROOT / "data" / "input"
 
 # name: maximum tetrahedron volume (-a). The name has no dots: TetGen cuts it at the first '.'

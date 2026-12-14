@@ -13,17 +13,17 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "experiments"))
-from generate_quality_meshes import TETGEN, TETGEN_151, quality_mesh  # noqa: E402
+from generate_quality_meshes import TETGEN, TETGEN_151, TETGEN_HSI, quality_mesh  # noqa: E402
 
 # Generated meshes go to data/experiments/ (ignored by git)
 OUT = ROOT / "data" / "experiments" / "tetgen_versions"
 RESULTS = ROOT / "experiments" / "results" / "tetgen_versions.json"
 
-VERSIONS = {"1.6": TETGEN, "1.5.1": TETGEN_151}
+VERSIONS = {"1.6": TETGEN, "1.5.1": TETGEN_151, "hangsi": TETGEN_HSI}
 # name -> maximum tetrahedron volume (-a), same values as final_experiments.py
 VOLUMES = {"1000": 0.00038, "5000": 0.0000695, "10000": 0.000033}
 RATIOS = [1.5, 2.0]               # maximum radius-edge ratio (-q)
-ANGLES = [None, 10, 20, 25, 30]   # minimum dihedral angle in degrees (None: TetGen's default)
+ANGLES = [None, 10, 20]           # minimum dihedral angle in degrees (None: TetGen's default); 25 and 30 never finish
 TIMEOUT = 120                     # seconds; strict angles can keep TetGen running for a long time
 
 
@@ -56,12 +56,14 @@ def tetra_quality(pts, tets, ratio_bound, angle_bound):
     R = np.linalg.norm(center - a, axis=1)
     edges = [np.linalg.norm(P[:, j] - P[:, i], axis=1) for i in range(4) for j in range(i + 1, 4)]
     ratio = R / np.min(edges, axis=0)
+    volume = np.abs(np.einsum("ij,ij->i", b - a, np.cross(c - a, d - a))) / 6
     return dict(
         diedro_min=float(min_dihedral.min()), diedro_p1=float(np.percentile(min_dihedral, 1)),
         diedro_p5=float(np.percentile(min_dihedral, 5)), diedro_mediana=float(np.median(min_dihedral)),
         diedro_cumple_pct=float(100 * np.mean(min_dihedral >= angle_bound)),
         radio_arista_p99=float(np.percentile(ratio, 99)), radio_arista_max=float(ratio.max()),
         radio_arista_cumple_pct=float(100 * np.mean(ratio <= ratio_bound)),
+        vol_min=float(volume.min()), vol_max=float(volume.max()),
     )
 
 
@@ -84,7 +86,8 @@ def run(version, exe, size, vol, q, ang):
 
 def report(results):
     print(f"\n{'version':<8}{'objet.':>7}{'q':>5}{'ang':>5}{'puntos':>8}{'tets':>8}{'t(s)':>7}"
-          f"{'d.min':>7}{'d.p1':>7}{'d.p5':>7}{'d.med':>7}{'d.ok%':>7}{'re.p99':>8}{'re.ok%':>8}")
+          f"{'d.min':>7}{'d.p1':>7}{'d.p5':>7}{'d.med':>7}{'d.ok%':>7}{'re.p99':>8}{'re.ok%':>8}"
+          f"{'v.min':>10}{'v.max/a':>9}")
     for r in results:
         head = f"{r['version']:<8}{r['puntos_objetivo']:>7}{r['q']:>5}{str(r['angulo'] or '-'):>5}"
         if not r["termino"]:
@@ -92,7 +95,8 @@ def report(results):
             continue
         print(head + f"{r['puntos']:>8}{r['tetraedros']:>8}{r['tiempo_s']:>7.1f}{r['diedro_min']:>7.2f}"
               f"{r['diedro_p1']:>7.2f}{r['diedro_p5']:>7.2f}{r['diedro_mediana']:>7.2f}"
-              f"{r['diedro_cumple_pct']:>7.2f}{r['radio_arista_p99']:>8.3f}{r['radio_arista_cumple_pct']:>8.2f}")
+              f"{r['diedro_cumple_pct']:>7.2f}{r['radio_arista_p99']:>8.3f}{r['radio_arista_cumple_pct']:>8.2f}"
+              f"{r['vol_min']:>10.2e}{r['vol_max'] / r['a']:>9.2f}")
 
 
 if __name__ == "__main__":
