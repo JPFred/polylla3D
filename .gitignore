@@ -12,3 +12,4 @@ data/output/
 
 # Binaries
 legacy/notebooks/kernel
+tetgen151/build/
