@@ -33,6 +33,12 @@ Quality experiments for Polylla 3D Face and Edge.
   real tetrahedron quality and volume range. Writes
   results/tetgen_versions.json. 25 and 30 degrees were dropped: no version
   finishes with them.
+- calibrate_tetgen151.py: finds, by bisection, the maximum volume (-a) that
+  gives about 1000, 5000 and 10000 points with TetGen 1.5.1, for each radius-edge
+  ratio (1.5, 2.0) and minimum dihedral angle (none, 10, 20). Regenerates each
+  calibrated mesh in data/experiments/tetgen151/ and records its size,
+  tetrahedron quality and volume range. Writes
+  results/tetgen151_calibration.json, the input of the O4 experiments.
 - generate_test_cases.py: small controlled test cases with a known
   expected result (for now, a hexagonal bipyramid with a barrier face that
   Face must repair into 2 polyhedra). Writes to data/test_cases/.
