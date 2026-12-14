@@ -39,6 +39,10 @@ Quality experiments for Polylla 3D Face and Edge.
   calibrated mesh in data/experiments/tetgen151/ and records its size,
   tetrahedron quality and volume range. Writes
   results/tetgen151_calibration.json, the input of the O4 experiments.
+- export_tetgen151_camaron.py: writes the calibrated TetGen 1.5.1 meshes as
+  VISF files for a visual check in Camaron, each tetrahedron as a polyhedron
+  with its own outward faces. By default exports the 5000 point meshes; pass
+  mesh names to export others. Writes <mesh>_camaron.visf next to each mesh.
 - generate_test_cases.py: small controlled test cases with a known
   expected result (for now, a hexagonal bipyramid with a barrier face that
   Face must repair into 2 polyhedra). Writes to data/test_cases/.
