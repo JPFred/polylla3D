@@ -9,6 +9,7 @@ data/experiments/
 data/generated/
 data/input/
 data/output/
+data/test_cases/
 
 # Binaries
 legacy/notebooks/kernel
