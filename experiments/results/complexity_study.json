@@ -1,679 +1,469 @@
 [
   {
-    "malla": "1000quality",
-    "tipo": "quality",
+    "mesh": "1000quality_q20d0",
+    "type": "quality",
     "params": {
+      "tetgen": "1.5.1",
+      "target_points": 1000,
       "q": 2.0,
-      "a": 0.00038
+      "angle": null,
+      "a": 0.0006196619754022576
     },
-    "puntos": 1027,
-    "tetraedros": 4711,
-    "caras": 9925,
-    "aristas": 6240,
-    "repeticiones": 3,
-    "corridas": [
+    "points": 990,
+    "tetrahedra": 3764,
+    "faces": 8220,
+    "edges": 5445,
+    "repeats": 3,
+    "runs": [
       {
-        "algoritmo": "face are1",
-        "lectura_s": 0.14480470004491508,
-        "fases_s": {
-          "etiquetado": 0.3832290000282228,
-          "recorrido": 0.011856400058604777,
-          "reparacion": 0.014411000302061439
+        "algorithm": "face are1",
+        "read_time_s": 0.09015100001124665,
+        "phase_times_s": {
+          "labeling": 0.2754005999886431,
+          "traversal": 0.007723000133410096,
+          "repair": 0.009416399814654142
         },
-        "construccion_s": 0.409496400388889,
-        "poliedros": 1518,
-        "solos": 150,
-        "reparados": 352,
-        "solos_unidos": 0
+        "build_time_s": 0.2925399999367073,
+        "polyhedra": 1171,
+        "single_tetrahedra": 76,
+        "repaired": 220,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge sin union",
-        "lectura_s": 0.1970588999101892,
-        "fases_s": {
-          "etiquetado": 0.00961419998202473,
-          "union": 0.021103600040078163,
-          "fusion": 4.00003045797348e-07
+        "algorithm": "edge no merge",
+        "read_time_s": 0.15643080000882037,
+        "phase_times_s": {
+          "labeling": 0.007299099990632385,
+          "union": 0.013296299992362037,
+          "merge": 3.00002284348011e-07
         },
-        "construccion_s": 0.03071820002514869,
-        "poliedros": 2267,
-        "solos": 945,
-        "reparados": 47,
-        "solos_unidos": 0
+        "build_time_s": 0.02059569998527877,
+        "polyhedra": 1828,
+        "single_tetrahedra": 726,
+        "repaired": 15,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge convexity",
-        "lectura_s": 0.1970151000423357,
-        "fases_s": {
-          "etiquetado": 0.012130799936130643,
-          "union": 0.021238200017251074,
-          "fusion": 3.5294032000238076
+        "algorithm": "edge convexity",
+        "read_time_s": 0.11076969999703579,
+        "phase_times_s": {
+          "labeling": 0.009050799999386072,
+          "union": 0.01574810000602156,
+          "merge": 1.823914100008551
         },
-        "construccion_s": 3.5627721999771893,
-        "poliedros": 1539,
-        "solos": 0,
-        "reparados": 47,
-        "solos_unidos": 728
+        "build_time_s": 1.8487130000139587,
+        "polyhedra": 1245,
+        "single_tetrahedra": 0,
+        "repaired": 15,
+        "merged_singles": 583
       }
     ]
   },
   {
-    "malla": "2000quality",
-    "tipo": "quality",
+    "mesh": "5000quality_q20d0",
+    "type": "quality",
     "params": {
+      "tetgen": "1.5.1",
+      "target_points": 5000,
       "q": 2.0,
-      "a": 0.00019
+      "angle": null,
+      "a": 8.588284148946605e-05
     },
-    "puntos": 1947,
-    "tetraedros": 9469,
-    "caras": 19731,
-    "aristas": 12208,
-    "repeticiones": 3,
-    "corridas": [
+    "points": 5202,
+    "tetrahedra": 24453,
+    "faces": 51430,
+    "edges": 32178,
+    "repeats": 3,
+    "runs": [
       {
-        "algoritmo": "face are1",
-        "lectura_s": 0.3269801000133157,
-        "fases_s": {
-          "etiquetado": 0.7415831999387592,
-          "recorrido": 0.025271101156249642,
-          "reparacion": 0.0320919988444075
+        "algorithm": "face are1",
+        "read_time_s": 0.8480847000028007,
+        "phase_times_s": {
+          "labeling": 1.9815477000083774,
+          "traversal": 0.05529050045879558,
+          "repair": 0.0672384997305926
         },
-        "construccion_s": 0.7989462999394163,
-        "poliedros": 3016,
-        "solos": 250,
-        "reparados": 692,
-        "solos_unidos": 0
+        "build_time_s": 2.1040767001977656,
+        "polyhedra": 7800,
+        "single_tetrahedra": 495,
+        "repaired": 1660,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge sin union",
-        "lectura_s": 0.4198970999568701,
-        "fases_s": {
-          "etiquetado": 0.030151900020428002,
-          "union": 0.04723979998379946,
-          "fusion": 3.00002284348011e-07
+        "algorithm": "edge no merge",
+        "read_time_s": 0.9863711000070907,
+        "phase_times_s": {
+          "labeling": 0.06280050001805648,
+          "union": 0.1921751000045333,
+          "merge": 5.00003807246685e-07
         },
-        "construccion_s": 0.07739200000651181,
-        "poliedros": 4467,
-        "solos": 1811,
-        "reparados": 79,
-        "solos_unidos": 0
+        "build_time_s": 0.25497610002639703,
+        "polyhedra": 11836,
+        "single_tetrahedra": 4761,
+        "repaired": 101,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge convexity",
-        "lectura_s": 0.38115289993584156,
-        "fases_s": {
-          "etiquetado": 0.025152700021862984,
-          "union": 0.04828389990143478,
-          "fusion": 6.249030999955721
+        "algorithm": "edge convexity",
+        "read_time_s": 1.0407318999932613,
+        "phase_times_s": {
+          "labeling": 0.05322650002199225,
+          "union": 0.10762669998803176,
+          "merge": 14.1107138999796
         },
-        "construccion_s": 6.322467599879019,
-        "poliedros": 3032,
-        "solos": 0,
-        "reparados": 79,
-        "solos_unidos": 1435
+        "build_time_s": 14.271567099989625,
+        "polyhedra": 8081,
+        "single_tetrahedra": 0,
+        "repaired": 101,
+        "merged_singles": 3755
       }
     ]
   },
   {
-    "malla": "5000quality",
-    "tipo": "quality",
+    "mesh": "10000quality_q20d0",
+    "type": "quality",
     "params": {
+      "tetgen": "1.5.1",
+      "target_points": 10000,
       "q": 2.0,
-      "a": 6.95e-05
+      "angle": null,
+      "a": 4.039522234497361e-05
     },
-    "puntos": 5030,
-    "tetraedros": 25992,
-    "caras": 53590,
-    "aristas": 32627,
-    "repeticiones": 3,
-    "corridas": [
+    "points": 10063,
+    "tetrahedra": 50832,
+    "faces": 105708,
+    "edges": 64938,
+    "repeats": 3,
+    "runs": [
       {
-        "algoritmo": "face are1",
-        "lectura_s": 0.8838089000200853,
-        "fases_s": {
-          "etiquetado": 2.045138099929318,
-          "recorrido": 0.06398459698539227,
-          "reparacion": 0.08129909890703857
+        "algorithm": "face are1",
+        "read_time_s": 1.7563523999997415,
+        "phase_times_s": {
+          "labeling": 3.598292999988189,
+          "traversal": 0.11978700020699762,
+          "repair": 0.14236979981069453
         },
-        "construccion_s": 2.1904217958217487,
-        "poliedros": 8151,
-        "solos": 622,
-        "reparados": 1853,
-        "solos_unidos": 0
+        "build_time_s": 3.860449800005881,
+        "polyhedra": 16391,
+        "single_tetrahedra": 1172,
+        "repaired": 3634,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge sin union",
-        "lectura_s": 1.2076912000775337,
-        "fases_s": {
-          "etiquetado": 0.06583620002493262,
-          "union": 0.12665009999182075,
-          "fusion": 4.00003045797348e-07
+        "algorithm": "edge no merge",
+        "read_time_s": 2.456786700000521,
+        "phase_times_s": {
+          "labeling": 0.1320584999921266,
+          "union": 0.36349620000692084,
+          "merge": 6.00004568696022e-07
         },
-        "construccion_s": 0.19248670001979917,
-        "poliedros": 12115,
-        "solos": 4899,
-        "reparados": 266,
-        "solos_unidos": 0
+        "build_time_s": 0.49555530000361614,
+        "polyhedra": 24723,
+        "single_tetrahedra": 10194,
+        "repaired": 288,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge convexity",
-        "lectura_s": 1.185895700007677,
-        "fases_s": {
-          "etiquetado": 0.14385859994217753,
-          "union": 0.12159279990009964,
-          "fusion": 16.99797749996651
+        "algorithm": "edge convexity",
+        "read_time_s": 2.3380873999849427,
+        "phase_times_s": {
+          "labeling": 0.13188630001968704,
+          "union": 0.2427410999953281,
+          "merge": 26.254602999979397
         },
-        "construccion_s": 17.263428899808787,
-        "poliedros": 8310,
-        "solos": 0,
-        "reparados": 266,
-        "solos_unidos": 3805
+        "build_time_s": 26.629230399994412,
+        "polyhedra": 16680,
+        "single_tetrahedra": 0,
+        "repaired": 288,
+        "merged_singles": 8043
       }
     ]
   },
   {
-    "malla": "10000quality",
-    "tipo": "quality",
+    "mesh": "50000quality_q20d0",
+    "type": "quality",
     "params": {
+      "tetgen": "1.5.1",
+      "target_points": 50000,
       "q": 2.0,
-      "a": 3.3e-05
+      "angle": null,
+      "a": 6.725441193871602e-06
     },
-    "puntos": 10201,
-    "tetraedros": 54691,
-    "caras": 112063,
-    "aristas": 67572,
-    "repeticiones": 3,
-    "corridas": [
+    "points": 52168,
+    "tetrahedra": 290309,
+    "faces": 593901,
+    "edges": 355759,
+    "repeats": 3,
+    "runs": [
       {
-        "algoritmo": "face are1",
-        "lectura_s": 2.17490700003691,
-        "fases_s": {
-          "etiquetado": 4.219029700034298,
-          "recorrido": 0.14850270026363432,
-          "reparacion": 0.1782572998199612
+        "algorithm": "face are1",
+        "read_time_s": 16.74599510000553,
+        "phase_times_s": {
+          "labeling": 20.051047199987806,
+          "traversal": 1.1100051014509518,
+          "repair": 0.8428184994845651
         },
-        "construccion_s": 4.5457897001178935,
-        "poliedros": 17165,
-        "solos": 1268,
-        "reparados": 3959,
-        "solos_unidos": 0
+        "build_time_s": 22.003870800923323,
+        "polyhedra": 94226,
+        "single_tetrahedra": 6813,
+        "repaired": 21023,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge sin union",
-        "lectura_s": 3.3418834999902174,
-        "fases_s": {
-          "etiquetado": 0.17552470008376986,
-          "union": 0.26819999993313104,
-          "fusion": 7.00005330145359e-07
+        "algorithm": "edge no merge",
+        "read_time_s": 24.748791999998502,
+        "phase_times_s": {
+          "labeling": 2.1075866000028327,
+          "union": 3.818590100010624,
+          "merge": 8.999777492135763e-07
         },
-        "construccion_s": 0.44372540002223104,
-        "poliedros": 25336,
-        "solos": 10198,
-        "reparados": 535,
-        "solos_unidos": 0
+        "build_time_s": 5.926177599991206,
+        "polyhedra": 138831,
+        "single_tetrahedra": 55021,
+        "repaired": 1627,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge convexity",
-        "lectura_s": 2.877977399970405,
-        "fases_s": {
-          "etiquetado": 0.16420710005331784,
-          "union": 0.30401820002589375,
-          "fusion": 35.819757600082085
+        "algorithm": "edge convexity",
+        "read_time_s": 25.855383799993433,
+        "phase_times_s": {
+          "labeling": 2.2203232000174467,
+          "union": 4.02636600000551,
+          "merge": 147.2180420999939
         },
-        "construccion_s": 36.287982900161296,
-        "poliedros": 17429,
-        "solos": 0,
-        "reparados": 535,
-        "solos_unidos": 7907
+        "build_time_s": 153.46473130001687,
+        "polyhedra": 95152,
+        "single_tetrahedra": 0,
+        "repaired": 1627,
+        "merged_singles": 43679
       }
     ]
   },
   {
-    "malla": "20000quality",
-    "tipo": "quality",
+    "mesh": "1000grid",
+    "type": "grid",
     "params": {
-      "q": 2.0,
-      "a": 1.65e-05
+      "tetgen": "1.5.1",
+      "points_per_axis": 10
     },
-    "puntos": 19642,
-    "tetraedros": 108523,
-    "caras": 221240,
-    "aristas": 132358,
-    "repeticiones": 3,
-    "corridas": [
+    "points": 1000,
+    "tetrahedra": 4374,
+    "faces": 9234,
+    "edges": 5859,
+    "repeats": 3,
+    "runs": [
       {
-        "algoritmo": "face are1",
-        "lectura_s": 4.537637499975972,
-        "fases_s": {
-          "etiquetado": 7.377805900061503,
-          "recorrido": 0.2727776006795466,
-          "reparacion": 0.37613929889630526
+        "algorithm": "face are1",
+        "read_time_s": 0.0820343000232242,
+        "phase_times_s": {
+          "labeling": 0.30686539999442175,
+          "traversal": 0.01007810010924004,
+          "repair": 0.0018010998901445419
         },
-        "construccion_s": 8.026722799637355,
-        "poliedros": 33704,
-        "solos": 2296,
-        "reparados": 7817,
-        "solos_unidos": 0
+        "build_time_s": 0.31874459999380633,
+        "polyhedra": 1478,
+        "single_tetrahedra": 0,
+        "repaired": 57,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge sin union",
-        "lectura_s": 6.429454099969007,
-        "fases_s": {
-          "etiquetado": 0.6122628999873996,
-          "union": 0.8537106999428943,
-          "fusion": 6.00004568696022e-07
+        "algorithm": "edge no merge",
+        "read_time_s": 0.154704499989748,
+        "phase_times_s": {
+          "labeling": 0.009545800014166161,
+          "union": 0.011019700003089383,
+          "merge": 7.00005330145359e-07
         },
-        "construccion_s": 1.4659741999348626,
-        "poliedros": 50341,
-        "solos": 20164,
-        "reparados": 1066,
-        "solos_unidos": 0
+        "build_time_s": 0.02056620002258569,
+        "polyhedra": 729,
+        "single_tetrahedra": 0,
+        "repaired": 0,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge convexity",
-        "lectura_s": 6.261145800002851,
-        "fases_s": {
-          "etiquetado": 0.326857200008817,
-          "union": 0.8358663000399247,
-          "fusion": 63.29683699994348
+        "algorithm": "edge convexity",
+        "read_time_s": 0.12223100001574494,
+        "phase_times_s": {
+          "labeling": 0.008640200016088784,
+          "union": 0.010716899996623397,
+          "merge": 0.0005497999954968691
         },
-        "construccion_s": 64.45956049999222,
-        "poliedros": 34724,
-        "solos": 0,
-        "reparados": 1066,
-        "solos_unidos": 15617
+        "build_time_s": 0.01990690000820905,
+        "polyhedra": 729,
+        "single_tetrahedra": 0,
+        "repaired": 0,
+        "merged_singles": 0
       }
     ]
   },
   {
-    "malla": "50000quality",
-    "tipo": "quality",
+    "mesh": "4913grid",
+    "type": "grid",
     "params": {
-      "q": 2.0,
-      "a": 6.279e-06
+      "tetgen": "1.5.1",
+      "points_per_axis": 17
     },
-    "puntos": 50023,
-    "tetraedros": 285349,
-    "caras": 578677,
-    "aristas": 343350,
-    "repeticiones": 3,
-    "corridas": [
+    "points": 4913,
+    "tetrahedra": 24576,
+    "faces": 50688,
+    "edges": 31024,
+    "repeats": 3,
+    "runs": [
       {
-        "algoritmo": "face are1",
-        "lectura_s": 21.155870700022206,
-        "fases_s": {
-          "etiquetado": 21.920309100067243,
-          "recorrido": 0.8078715045703575,
-          "reparacion": 0.9997030954109505
+        "algorithm": "face are1",
+        "read_time_s": 0.5344801000028383,
+        "phase_times_s": {
+          "labeling": 1.6587024999898858,
+          "traversal": 0.047995800530770794,
+          "repair": 0.0679382994712796
         },
-        "construccion_s": 23.72788370004855,
-        "poliedros": 88554,
-        "solos": 5943,
-        "reparados": 20531,
-        "solos_unidos": 0
+        "build_time_s": 1.7746365999919362,
+        "polyhedra": 8192,
+        "single_tetrahedra": 0,
+        "repaired": 2359,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge sin union",
-        "lectura_s": 29.993282399955206,
-        "fases_s": {
-          "etiquetado": 2.4016708999406546,
-          "union": 3.509602200007066,
-          "fusion": 9.00006853044033e-07
+        "algorithm": "edge no merge",
+        "read_time_s": 0.7690379999985453,
+        "phase_times_s": {
+          "labeling": 0.12287530000321567,
+          "union": 0.05879460001597181,
+          "merge": 7.00005330145359e-07
         },
-        "construccion_s": 5.911273999954574,
-        "poliedros": 131531,
-        "solos": 52276,
-        "reparados": 2859,
-        "solos_unidos": 0
+        "build_time_s": 0.18167060002451763,
+        "polyhedra": 4096,
+        "single_tetrahedra": 0,
+        "repaired": 0,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge convexity",
-        "lectura_s": 25.91907760000322,
-        "fases_s": {
-          "etiquetado": 2.1782255000434816,
-          "union": 4.013211000012234,
-          "fusion": 142.36781209998298
+        "algorithm": "edge convexity",
+        "read_time_s": 0.797310500027379,
+        "phase_times_s": {
+          "labeling": 0.043101899995235726,
+          "union": 0.05910110002150759,
+          "merge": 0.0041043999954126775
         },
-        "construccion_s": 148.5592486000387,
-        "poliedros": 91243,
-        "solos": 0,
-        "reparados": 2859,
-        "solos_unidos": 40288
+        "build_time_s": 0.106307400012156,
+        "polyhedra": 4096,
+        "single_tetrahedra": 0,
+        "repaired": 0,
+        "merged_singles": 0
       }
     ]
   },
   {
-    "malla": "1000grid",
-    "tipo": "grid",
+    "mesh": "10648grid",
+    "type": "grid",
     "params": {
-      "puntos_por_eje": 10
+      "tetgen": "1.5.1",
+      "points_per_axis": 22
     },
-    "puntos": 1000,
-    "tetraedros": 4374,
-    "caras": 9234,
-    "aristas": 5859,
-    "repeticiones": 3,
-    "corridas": [
+    "points": 10648,
+    "tetrahedra": 55566,
+    "faces": 113778,
+    "edges": 68859,
+    "repeats": 3,
+    "runs": [
       {
-        "algoritmo": "face are1",
-        "lectura_s": 0.08376639999914914,
-        "fases_s": {
-          "etiquetado": 0.28754739998839796,
-          "recorrido": 0.00973869999870658,
-          "reparacion": 0.0017607997870072722
+        "algorithm": "face are1",
+        "read_time_s": 1.3844876999792177,
+        "phase_times_s": {
+          "labeling": 3.660417299979599,
+          "traversal": 0.13013479975052178,
+          "repair": 0.023719099874142557
         },
-        "construccion_s": 0.2990468997741118,
-        "poliedros": 1472,
-        "solos": 0,
-        "reparados": 50,
-        "solos_unidos": 0
+        "build_time_s": 3.8142711996042635,
+        "polyhedra": 18522,
+        "single_tetrahedra": 0,
+        "repaired": 790,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge sin union",
-        "lectura_s": 0.12104559992440045,
-        "fases_s": {
-          "etiquetado": 0.008641299908049405,
-          "union": 0.01035050000064075,
-          "fusion": 4.00003045797348e-07
+        "algorithm": "edge no merge",
+        "read_time_s": 2.1887795999937225,
+        "phase_times_s": {
+          "labeling": 0.1017920000012964,
+          "union": 0.15350189997116104,
+          "merge": 8.00006091594696e-07
         },
-        "construccion_s": 0.018992199911735952,
-        "poliedros": 729,
-        "solos": 0,
-        "reparados": 0,
-        "solos_unidos": 0
+        "build_time_s": 0.25529469997854903,
+        "polyhedra": 9261,
+        "single_tetrahedra": 0,
+        "repaired": 0,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge convexity",
-        "lectura_s": 0.11931889993138611,
-        "fases_s": {
-          "etiquetado": 0.008208199986256659,
-          "union": 0.010120499995537102,
-          "fusion": 0.0004734999965876341
+        "algorithm": "edge convexity",
+        "read_time_s": 2.0758631999779027,
+        "phase_times_s": {
+          "labeling": 0.1027438000019174,
+          "union": 0.15764940000372007,
+          "merge": 0.012060600012773648
         },
-        "construccion_s": 0.018802199978381395,
-        "poliedros": 729,
-        "solos": 0,
-        "reparados": 0,
-        "solos_unidos": 0
+        "build_time_s": 0.27245380001841113,
+        "polyhedra": 9261,
+        "single_tetrahedra": 0,
+        "repaired": 0,
+        "merged_singles": 0
       }
     ]
   },
   {
-    "malla": "2197grid",
-    "tipo": "grid",
+    "mesh": "50653grid",
+    "type": "grid",
     "params": {
-      "puntos_por_eje": 13
+      "tetgen": "1.5.1",
+      "points_per_axis": 37
     },
-    "puntos": 2197,
-    "tetraedros": 10368,
-    "caras": 21600,
-    "aristas": 13428,
-    "repeticiones": 3,
-    "corridas": [
+    "points": 50653,
+    "tetrahedra": 279936,
+    "faces": 567648,
+    "edges": 338364,
+    "repeats": 3,
+    "runs": [
       {
-        "algoritmo": "face are1",
-        "lectura_s": 0.1810051000211388,
-        "fases_s": {
-          "etiquetado": 0.7021377000492066,
-          "recorrido": 0.02197290025651455,
-          "reparacion": 0.005224200082011521
+        "algorithm": "face are1",
+        "read_time_s": 11.651922899996862,
+        "phase_times_s": {
+          "labeling": 18.27260229998501,
+          "traversal": 1.1717465983820148,
+          "repair": 0.2630809989350382
         },
-        "construccion_s": 0.7293348003877327,
-        "poliedros": 3464,
-        "solos": 0,
-        "reparados": 151,
-        "solos_unidos": 0
+        "build_time_s": 19.707429897302063,
+        "polyhedra": 93960,
+        "single_tetrahedra": 0,
+        "repaired": 8281,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge sin union",
-        "lectura_s": 0.35207609995268285,
-        "fases_s": {
-          "etiquetado": 0.02099119999911636,
-          "union": 0.02758460002951324,
-          "fusion": 8.00006091594696e-07
+        "algorithm": "edge no merge",
+        "read_time_s": 17.791091699997196,
+        "phase_times_s": {
+          "labeling": 1.3359419000044,
+          "union": 1.651445600000443,
+          "merge": 8.00006091594696e-07
         },
-        "construccion_s": 0.048576600034721196,
-        "poliedros": 1728,
-        "solos": 0,
-        "reparados": 0,
-        "solos_unidos": 0
+        "build_time_s": 2.9873883000109345,
+        "polyhedra": 46656,
+        "single_tetrahedra": 0,
+        "repaired": 0,
+        "merged_singles": 0
       },
       {
-        "algoritmo": "edge convexity",
-        "lectura_s": 0.2743672999786213,
-        "fases_s": {
-          "etiquetado": 0.018466199981048703,
-          "union": 0.025402699946425855,
-          "fusion": 0.0013197000371292233
+        "algorithm": "edge convexity",
+        "read_time_s": 18.561723799997708,
+        "phase_times_s": {
+          "labeling": 1.396934999997029,
+          "union": 1.7129046999907587,
+          "merge": 0.06719010000233538
         },
-        "construccion_s": 0.04518859996460378,
-        "poliedros": 1728,
-        "solos": 0,
-        "reparados": 0,
-        "solos_unidos": 0
-      }
-    ]
-  },
-  {
-    "malla": "4913grid",
-    "tipo": "grid",
-    "params": {
-      "puntos_por_eje": 17
-    },
-    "puntos": 4913,
-    "tetraedros": 24576,
-    "caras": 50688,
-    "aristas": 31024,
-    "repeticiones": 3,
-    "corridas": [
-      {
-        "algoritmo": "face are1",
-        "lectura_s": 0.7209748000605032,
-        "fases_s": {
-          "etiquetado": 1.6465900000184774,
-          "recorrido": 0.0527625004760921,
-          "reparacion": 0.06710279954131693
-        },
-        "construccion_s": 1.7664553000358865,
-        "poliedros": 8192,
-        "solos": 0,
-        "reparados": 2245,
-        "solos_unidos": 0
-      },
-      {
-        "algoritmo": "edge sin union",
-        "lectura_s": 0.8404434999683872,
-        "fases_s": {
-          "etiquetado": 0.043594000046141446,
-          "union": 0.061247100005857646,
-          "fusion": 6.998889148235321e-07
-        },
-        "construccion_s": 0.10484179994091392,
-        "poliedros": 4096,
-        "solos": 0,
-        "reparados": 0,
-        "solos_unidos": 0
-      },
-      {
-        "algoritmo": "edge convexity",
-        "lectura_s": 0.8053898999933153,
-        "fases_s": {
-          "etiquetado": 0.043044400052167475,
-          "union": 0.06165039993356913,
-          "fusion": 0.004568499978631735
-        },
-        "construccion_s": 0.10926329996436834,
-        "poliedros": 4096,
-        "solos": 0,
-        "reparados": 0,
-        "solos_unidos": 0
-      }
-    ]
-  },
-  {
-    "malla": "10648grid",
-    "tipo": "grid",
-    "params": {
-      "puntos_por_eje": 22
-    },
-    "puntos": 10648,
-    "tetraedros": 55566,
-    "caras": 113778,
-    "aristas": 68859,
-    "repeticiones": 3,
-    "corridas": [
-      {
-        "algoritmo": "face are1",
-        "lectura_s": 1.492981699993834,
-        "fases_s": {
-          "etiquetado": 3.6064240999985486,
-          "recorrido": 0.12858559924643487,
-          "reparacion": 0.022964200004935265
-        },
-        "construccion_s": 3.7579738992499188,
-        "poliedros": 18522,
-        "solos": 0,
-        "reparados": 743,
-        "solos_unidos": 0
-      },
-      {
-        "algoritmo": "edge sin union",
-        "lectura_s": 2.161566899972968,
-        "fases_s": {
-          "etiquetado": 0.10428899992257357,
-          "union": 0.15425560006406158,
-          "fusion": 7.00005330145359e-07
-        },
-        "construccion_s": 0.2585452999919653,
-        "poliedros": 9261,
-        "solos": 0,
-        "reparados": 0,
-        "solos_unidos": 0
-      },
-      {
-        "algoritmo": "edge convexity",
-        "lectura_s": 2.0382962999865413,
-        "fases_s": {
-          "etiquetado": 0.10235950001515448,
-          "union": 0.15346739999949932,
-          "fusion": 0.01190609997138381
-        },
-        "construccion_s": 0.2677329999860376,
-        "poliedros": 9261,
-        "solos": 0,
-        "reparados": 0,
-        "solos_unidos": 0
-      }
-    ]
-  },
-  {
-    "malla": "19683grid",
-    "tipo": "grid",
-    "params": {
-      "puntos_por_eje": 27
-    },
-    "puntos": 19683,
-    "tetraedros": 105456,
-    "caras": 214968,
-    "aristas": 129194,
-    "repeticiones": 3,
-    "corridas": [
-      {
-        "algoritmo": "face are1",
-        "lectura_s": 3.278323599952273,
-        "fases_s": {
-          "etiquetado": 6.786893800017424,
-          "recorrido": 0.43833920056931674,
-          "reparacion": 0.05264989985153079
-        },
-        "construccion_s": 7.2778829004382715,
-        "poliedros": 35164,
-        "solos": 0,
-        "reparados": 1590,
-        "solos_unidos": 0
-      },
-      {
-        "algoritmo": "edge sin union",
-        "lectura_s": 4.639589499915019,
-        "fases_s": {
-          "etiquetado": 0.5190337999956682,
-          "union": 0.3111056999769062,
-          "fusion": 7.00005330145359e-07
-        },
-        "construccion_s": 0.8301401999779046,
-        "poliedros": 17576,
-        "solos": 0,
-        "reparados": 0,
-        "solos_unidos": 0
-      },
-      {
-        "algoritmo": "edge convexity",
-        "lectura_s": 4.842170699965209,
-        "fases_s": {
-          "etiquetado": 0.20177919999696314,
-          "union": 0.3078597999410704,
-          "fusion": 0.025098599959164858
-        },
-        "construccion_s": 0.5347375998971984,
-        "poliedros": 17576,
-        "solos": 0,
-        "reparados": 0,
-        "solos_unidos": 0
-      }
-    ]
-  },
-  {
-    "malla": "50653grid",
-    "tipo": "grid",
-    "params": {
-      "puntos_por_eje": 37
-    },
-    "puntos": 50653,
-    "tetraedros": 279936,
-    "caras": 567648,
-    "aristas": 338364,
-    "repeticiones": 3,
-    "corridas": [
-      {
-        "algoritmo": "face are1",
-        "lectura_s": 12.843276100000367,
-        "fases_s": {
-          "etiquetado": 17.94882090005558,
-          "recorrido": 0.9896318002138287,
-          "reparacion": 0.2526231030933559
-        },
-        "construccion_s": 19.191075803362764,
-        "poliedros": 94064,
-        "solos": 0,
-        "reparados": 8096,
-        "solos_unidos": 0
-      },
-      {
-        "algoritmo": "edge sin union",
-        "lectura_s": 18.16136380005628,
-        "fases_s": {
-          "etiquetado": 1.3401843000901863,
-          "union": 1.4021795999724418,
-          "fusion": 7.00005330145359e-07
-        },
-        "construccion_s": 2.7423646000679582,
-        "poliedros": 46656,
-        "solos": 0,
-        "reparados": 0,
-        "solos_unidos": 0
-      },
-      {
-        "algoritmo": "edge convexity",
-        "lectura_s": 18.62941330007743,
-        "fases_s": {
-          "etiquetado": 1.4005492000142112,
-          "union": 1.705144300009124,
-          "fusion": 0.06650449999142438
-        },
-        "construccion_s": 3.1721980000147596,
-        "poliedros": 46656,
-        "solos": 0,
-        "reparados": 0,
-        "solos_unidos": 0
+        "build_time_s": 3.177029799990123,
+        "polyhedra": 46656,
+        "single_tetrahedra": 0,
+        "repaired": 0,
+        "merged_singles": 0
       }
     ]
   }
