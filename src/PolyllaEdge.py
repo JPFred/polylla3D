@@ -32,7 +32,7 @@ class PolyllaEdge(PolyllaMesh):
         t0 = time.perf_counter()
         self.longest_edges = self.calculate_longest_edges()
         self.sorted_edges = self.sort_edges_by_length()
-        self.times["etiquetado"] = time.perf_counter() - t0
+        self.times["labeling"] = time.perf_counter() - t0
         if verbose:
             self.check_edge_order()
 
@@ -76,7 +76,7 @@ class PolyllaEdge(PolyllaMesh):
         t0 = time.perf_counter()
         if merge_criterion is not None:
             self.merge_single_tetrahedra(merge_criterion, verbose)
-        self.times["fusion"] = time.perf_counter() - t0
+        self.times["merge"] = time.perf_counter() - t0
 
 #############################################################################################
 # LABEL PHASE
@@ -283,8 +283,8 @@ if __name__ == "__main__":
     output_folder = PROJECT_ROOT / "data" / "output"
     output_folder.mkdir(parents=True, exist_ok=True)
 
-    # file can be "27uniform.1", "43quality.1", ... (quality meshes: experiments/generate_quality_meshes.py)
-    file = "64uniform.1"
+    # file can be "1000grid.1", "1000quality_q20d0.1", ... (meshes: notebooks/mesh_generation.ipynb)
+    file = "1000grid.1"
     separate_hanging = True
     verbose = True
     merge_criterion = ConvexityCriterion()   # None to skip the merge phase

@@ -52,7 +52,7 @@ class PolyllaFace(PolyllaMesh):
         self.longest_faces = self.FLAGS[flag]()
         self.seed_tetra = self.calculate_seed_tetrahedrons()
         self.bitvector_frontier_faces = self.calculate_frontier_faces()
-        self.times["etiquetado"] = time.perf_counter() - t0
+        self.times["labeling"] = time.perf_counter() - t0
 
         # Traversal phase, with the repair phase timed apart
         t0 = time.perf_counter()
@@ -73,8 +73,8 @@ class PolyllaFace(PolyllaMesh):
                 poly.tetras = polyhedron_tetras.copy()
                 poly.faces = polyhedron.copy()
                 self.polyhedral_mesh.append(poly)
-        self.times["recorrido"] = time.perf_counter() - t0 - repair_s
-        self.times["reparacion"] = repair_s
+        self.times["traversal"] = time.perf_counter() - t0 - repair_s
+        self.times["repair"] = repair_s
 
 #############################################################################################
 # FACE METRICS

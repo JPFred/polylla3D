@@ -11,14 +11,14 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 from newMesh import EdgeTetrahedronMesh  # noqa: E402
 from PolyllaEdge import PolyllaEdge  # noqa: E402
 
 TETGEN = ROOT / "tetgen" / "build" / "tetgen.exe"
-# Las mallas generadas van a data/experiments/ (ignorado por git)
-OUT = ROOT / "data" / "experiments" / "neighbor_study"
+# Las mallas generadas van a data/temporary/ (ignorado por git)
+OUT = ROOT / "data" / "temporary" / "neighbor_study"
 OUT.mkdir(parents=True, exist_ok=True)
 RESULTS = ROOT / "experiments" / "results" / "neighbor_study.json"
 

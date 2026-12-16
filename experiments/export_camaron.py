@@ -1,8 +1,9 @@
-# Exports the calibrated TetGen 1.5.1 meshes (calibrate_tetgen151.py) to VISF
-# for a visual check in Camaron: each tetrahedron is written as a polyhedron
-# with its own 4 faces, oriented outwards, since Camaron assigns each polygon
-# to a single polyhedron. Writes <mesh>_camaron.visf next to each mesh in
-# data/experiments/tetgen151/. Pass mesh names to export only those.
+# Exports meshes of the catalog (experiments/meshes.json) to VISF for a visual
+# check in Camaron: each tetrahedron is written as a polyhedron with its own 4
+# faces, oriented outwards, since Camaron assigns each polygon to a single
+# polyhedron. Reads the TetGen files from data/input/ and writes
+# <mesh>_camaron.visf to data/output/. Pass mesh names to export only those;
+# by default exports the 5000 point quality meshes.
 
 import sys
 from pathlib import Path
@@ -11,8 +12,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "experiments"))
-from calibrate_tetgen151 import OUT, mesh_name, RATIOS, ANGLES  # noqa: E402
-from compare_tetgen_versions import read_mesh  # noqa: E402
+from meshes import OUTPUT, catalog, input_path, read_mesh  # noqa: E402
 
 
 def write_visf(pts, tets, filename):
@@ -34,8 +34,12 @@ def write_visf(pts, tets, filename):
 
 
 if __name__ == "__main__":
-    names = sys.argv[1:] or [mesh_name(5000, q, ang) for q in RATIOS for ang in ANGLES]
+    names = sys.argv[1:] or [m["mesh"] for m in catalog(type="quality", target_points=5000)]
+    OUTPUT.mkdir(parents=True, exist_ok=True)
     for name in names:
-        pts, tets = read_mesh(OUT / f"{name}.1")
-        write_visf(pts, tets, OUT / f"{name}_camaron.visf")
-        print(f"{name}: {len(tets)} tetraedros -> {name}_camaron.visf")
+        entry = catalog(mesh=name)
+        if not entry:
+            sys.exit(f"{name} is not in experiments/meshes.json")
+        pts, tets = read_mesh(input_path(entry[0]))
+        write_visf(pts, tets, OUTPUT / f"{name}_camaron.visf")
+        print(f"{name}: {len(tets)} tetrahedra -> data/output/{name}_camaron.visf")
