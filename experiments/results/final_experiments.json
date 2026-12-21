@@ -19,11 +19,14 @@
         "tetra_rate": 1.9736842105263157,
         "tets_per_polyhedron_mean": 3.270223752151463,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 16,
         "faces_per_polyhedron_mean": 8.540447504302927,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 34,
         "edge_ratio_mean": 0.5002483864282371,
         "edge_ratio_min": 0.2569289194091805,
+        "edge_ratio_max": 0.8690421729872845,
         "kernel_rate": 97.76247848537005,
         "kernel_ratio_mean": 0.6933356824927754,
         "kernel_ratio_min": 0.0,
@@ -139,9 +142,9 @@
             "edge_ratio_mean": 0.3668764148949315
           }
         },
-        "read_time_s": 0.0846472000121139,
-        "build_time_s": 0.27888749999692664,
-        "metrics_time_s": 6.463186000008136
+        "read_time_s": 0.12330560002010316,
+        "build_time_s": 0.289670699974522,
+        "metrics_time_s": 6.143661600071937
       },
       {
         "algorithm": "edge no merge",
@@ -150,11 +153,14 @@
         "tetra_rate": 21.789473684210527,
         "tets_per_polyhedron_mean": 1.9978969505783386,
         "tets_per_polyhedron_median": 2.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 6,
         "faces_per_polyhedron_mean": 5.692954784437434,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 12,
         "edge_ratio_mean": 0.5751022129924899,
         "edge_ratio_min": 0.34916546143568905,
+        "edge_ratio_max": 0.9452055889516785,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8805560370153408,
         "kernel_ratio_min": 0.0638547600000254,
@@ -214,9 +220,9 @@
             "edge_ratio_mean": 0.4395034752141752
           }
         },
-        "read_time_s": 0.11841490000369959,
-        "build_time_s": 0.02019889999064617,
-        "metrics_time_s": 7.05319989999407
+        "read_time_s": 0.12437420000787824,
+        "build_time_s": 0.02597570000216365,
+        "metrics_time_s": 7.765044500003569
       },
       {
         "algorithm": "edge convexity",
@@ -225,11 +231,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3.008709422011085,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 9,
         "faces_per_polyhedron_mean": 7.480601741884402,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.5397547784057963,
         "edge_ratio_min": 0.2964362409062208,
+        "edge_ratio_max": 0.8347728680087595,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.7873102696193675,
         "kernel_ratio_min": 0.003281720705669382,
@@ -305,9 +314,9 @@
             "edge_ratio_mean": 0.41291388363209913
           }
         },
-        "read_time_s": 0.12660499999765307,
-        "build_time_s": 1.9238991999882273,
-        "metrics_time_s": 6.368793800007552
+        "read_time_s": 0.1452533999690786,
+        "build_time_s": 2.2428103999700397,
+        "metrics_time_s": 7.203522100113332
       }
     ]
   },
@@ -331,11 +340,14 @@
         "tetra_rate": 1.6904384574749076,
         "tets_per_polyhedron_mean": 3.3065502183406115,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 17,
         "faces_per_polyhedron_mean": 8.613100436681222,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 36,
         "edge_ratio_mean": 0.4878307593563134,
         "edge_ratio_min": 0.27611502470077554,
+        "edge_ratio_max": 0.8117405233635407,
         "kernel_rate": 97.81659388646288,
         "kernel_ratio_mean": 0.6860739403372762,
         "kernel_ratio_min": 0.0,
@@ -467,9 +479,9 @@
             "edge_ratio_mean": 0.3609376543360858
           }
         },
-        "read_time_s": 0.0765125000034459,
-        "build_time_s": 0.270602799981134,
-        "metrics_time_s": 5.932497800007695
+        "read_time_s": 0.1164313000626862,
+        "build_time_s": 0.3034068000270054,
+        "metrics_time_s": 6.613110600039363
       },
       {
         "algorithm": "edge no merge",
@@ -478,11 +490,14 @@
         "tetra_rate": 20.945589012150027,
         "tets_per_polyhedron_mean": 1.9957828149710068,
         "tets_per_polyhedron_median": 2,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 7,
         "faces_per_polyhedron_mean": 5.727991565629942,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 14,
         "edge_ratio_mean": 0.5724325952631548,
         "edge_ratio_min": 0.34427123786136404,
+        "edge_ratio_max": 0.8907612292553492,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8765411793086979,
         "kernel_ratio_min": 0.05647446643611739,
@@ -550,9 +565,9 @@
             "edge_ratio_mean": 0.44253036518511557
           }
         },
-        "read_time_s": 0.12039880000520498,
-        "build_time_s": 0.01999110000906512,
-        "metrics_time_s": 7.36863420001464
+        "read_time_s": 0.12670370005071163,
+        "build_time_s": 0.0230285000288859,
+        "metrics_time_s": 7.987165200058371
       },
       {
         "algorithm": "edge convexity",
@@ -561,11 +576,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 2.9740769835035348,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 9,
         "faces_per_polyhedron_mean": 7.461115475255302,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.5360446519032424,
         "edge_ratio_min": 0.33477785731868037,
+        "edge_ratio_max": 0.8007567030469157,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.785310796406246,
         "kernel_ratio_min": 0.009172652259795548,
@@ -641,9 +659,9 @@
             "edge_ratio_mean": 0.4841109619907452
           }
         },
-        "read_time_s": 0.14578809999511577,
-        "build_time_s": 1.9349164000013843,
-        "metrics_time_s": 6.40702839998994
+        "read_time_s": 0.13694100000429899,
+        "build_time_s": 2.1983737000264227,
+        "metrics_time_s": 7.035471000010148
       }
     ]
   },
@@ -667,11 +685,14 @@
         "tetra_rate": 0.8575031525851198,
         "tets_per_polyhedron_mean": 3.588235294117647,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 15,
         "faces_per_polyhedron_mean": 9.176470588235293,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 32,
         "edge_ratio_mean": 0.4893434374130403,
         "edge_ratio_min": 0.28464800664070306,
+        "edge_ratio_max": 0.9261953322257873,
         "kernel_rate": 97.82805429864253,
         "kernel_ratio_mean": 0.6543874362736806,
         "kernel_ratio_min": 0.0,
@@ -795,9 +816,9 @@
             "edge_ratio_mean": 0.3498817769943155
           }
         },
-        "read_time_s": 0.08286550000775605,
-        "build_time_s": 0.2888258000020869,
-        "metrics_time_s": 6.165968799992697
+        "read_time_s": 0.16948979999870062,
+        "build_time_s": 0.38526630005799234,
+        "metrics_time_s": 6.687844099942595
       },
       {
         "algorithm": "edge no merge",
@@ -806,11 +827,14 @@
         "tetra_rate": 22.799495586380832,
         "tets_per_polyhedron_mean": 1.9628712871287128,
         "tets_per_polyhedron_median": 2.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 6,
         "faces_per_polyhedron_mean": 5.69009900990099,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 12,
         "edge_ratio_mean": 0.591983683819066,
         "edge_ratio_min": 0.3497397613257778,
+        "edge_ratio_max": 0.9879198372006615,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8994227690539581,
         "kernel_ratio_min": 0.1215284032179984,
@@ -870,9 +894,9 @@
             "edge_ratio_mean": 0.47495922137667634
           }
         },
-        "read_time_s": 0.12761739999405108,
-        "build_time_s": 0.021883000008529052,
-        "metrics_time_s": 7.255493499978911
+        "read_time_s": 0.13333169999532402,
+        "build_time_s": 0.022249800036661327,
+        "metrics_time_s": 8.266267700004391
       },
       {
         "algorithm": "edge convexity",
@@ -881,11 +905,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3.0106302201974184,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 10,
         "faces_per_polyhedron_mean": 7.599088838268793,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.5463503331743197,
         "edge_ratio_min": 0.31172518531195337,
+        "edge_ratio_max": 0.9261953322257873,
         "kernel_rate": 99.92406985573272,
         "kernel_ratio_mean": 0.8052223923806252,
         "kernel_ratio_min": 0.0,
@@ -961,9 +988,9 @@
             "edge_ratio_mean": 0.4267449061193007
           }
         },
-        "read_time_s": 0.1331538999802433,
-        "build_time_s": 2.173575900000287,
-        "metrics_time_s": 6.682591399992816
+        "read_time_s": 0.17221290001180023,
+        "build_time_s": 2.567209900007583,
+        "metrics_time_s": 7.318461999995634
       }
     ]
   },
@@ -987,11 +1014,14 @@
         "tetra_rate": 2.0191285866099893,
         "tets_per_polyhedron_mean": 3.2143467122117846,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 14,
         "faces_per_polyhedron_mean": 8.42869342442357,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 30,
         "edge_ratio_mean": 0.4980094780444023,
         "edge_ratio_min": 0.27928144293331475,
+        "edge_ratio_max": 0.8109118116105201,
         "kernel_rate": 98.12126387702818,
         "kernel_ratio_mean": 0.6870424822192854,
         "kernel_ratio_min": 0.0,
@@ -1115,9 +1145,9 @@
             "edge_ratio_mean": 0.31717728587396593
           }
         },
-        "read_time_s": 0.0802630000107456,
-        "build_time_s": 0.278407799982233,
-        "metrics_time_s": 5.987438800017117
+        "read_time_s": 0.14715019997674972,
+        "build_time_s": 0.3090014000190422,
+        "metrics_time_s": 6.698169499984942
       },
       {
         "algorithm": "edge no merge",
@@ -1126,11 +1156,14 @@
         "tetra_rate": 19.28799149840595,
         "tets_per_polyhedron_mean": 2.0590809628008753,
         "tets_per_polyhedron_median": 2.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 6,
         "faces_per_polyhedron_mean": 5.792122538293216,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 12,
         "edge_ratio_mean": 0.5731364950349501,
         "edge_ratio_min": 0.31378663331848344,
+        "edge_ratio_max": 0.9121143099142751,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8698003037776707,
         "kernel_ratio_min": 0.07881145551824013,
@@ -1190,9 +1223,9 @@
             "edge_ratio_mean": 0.47704642515751056
           }
         },
-        "read_time_s": 0.12028280002414249,
-        "build_time_s": 0.019531700003426522,
-        "metrics_time_s": 6.915128100023139
+        "read_time_s": 0.13255469989962876,
+        "build_time_s": 0.020533300004899502,
+        "metrics_time_s": 7.574448200059123
       },
       {
         "algorithm": "edge convexity",
@@ -1201,11 +1234,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3.0232931726907633,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 9,
         "faces_per_polyhedron_mean": 7.498795180722891,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.5397603351712453,
         "edge_ratio_min": 0.31378663331848344,
+        "edge_ratio_max": 0.819010889766303,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.7731913355555573,
         "kernel_ratio_min": 0.016811828931219186,
@@ -1281,9 +1317,9 @@
             "edge_ratio_mean": 0.5361870801049696
           }
         },
-        "read_time_s": 0.09987119998550043,
-        "build_time_s": 1.7485285000002477,
-        "metrics_time_s": 6.462051600014092
+        "read_time_s": 0.11165530001744628,
+        "build_time_s": 1.9814782000612468,
+        "metrics_time_s": 6.941829800023697
       }
     ]
   },
@@ -1307,11 +1343,14 @@
         "tetra_rate": 1.9940915805022157,
         "tets_per_polyhedron_mean": 3.324058919803601,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 13,
         "faces_per_polyhedron_mean": 8.6481178396072,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 28,
         "edge_ratio_mean": 0.5015716623629202,
         "edge_ratio_min": 0.2764480427283363,
+        "edge_ratio_max": 0.8369633382857874,
         "kernel_rate": 98.1178396072013,
         "kernel_ratio_mean": 0.6875463560313253,
         "kernel_ratio_min": 0.0,
@@ -1427,9 +1466,9 @@
             "edge_ratio_mean": 0.44648791963906526
           }
         },
-        "read_time_s": 0.10755169999902137,
-        "build_time_s": 0.30145669999183156,
-        "metrics_time_s": 6.436586600000737
+        "read_time_s": 0.1781100999796763,
+        "build_time_s": 0.30115179996937513,
+        "metrics_time_s": 6.97461429995019
       },
       {
         "algorithm": "edge no merge",
@@ -1438,11 +1477,14 @@
         "tetra_rate": 20.236336779911372,
         "tets_per_polyhedron_mean": 2.035070140280561,
         "tets_per_polyhedron_median": 2.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 7,
         "faces_per_polyhedron_mean": 5.774549098196393,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 14,
         "edge_ratio_mean": 0.5817558757125064,
         "edge_ratio_min": 0.29715573009786783,
+        "edge_ratio_max": 0.876685532755744,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8750224744887891,
         "kernel_ratio_min": 0.03832241073513073,
@@ -1510,9 +1552,9 @@
             "edge_ratio_mean": 0.29715573009786783
           }
         },
-        "read_time_s": 0.1343901000218466,
-        "build_time_s": 0.021355600008973852,
-        "metrics_time_s": 7.522244399995543
+        "read_time_s": 0.18672100000549108,
+        "build_time_s": 0.03168860008008778,
+        "metrics_time_s": 9.3733174999943
       },
       {
         "algorithm": "edge convexity",
@@ -1521,11 +1563,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3.002217294900222,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 9,
         "faces_per_polyhedron_mean": 7.495934959349594,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.5463512934454757,
         "edge_ratio_min": 0.29715573009786783,
+        "edge_ratio_max": 0.8401155710477028,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.7832544241332252,
         "kernel_ratio_min": 0.03832241073513073,
@@ -1601,9 +1646,9 @@
             "edge_ratio_mean": 0.48726642637532214
           }
         },
-        "read_time_s": 0.11845150002045557,
-        "build_time_s": 2.1247323999996297,
-        "metrics_time_s": 6.951283699978376
+        "read_time_s": 0.17706070002168417,
+        "build_time_s": 2.8211569000268355,
+        "metrics_time_s": 8.007645900011994
       }
     ]
   },
@@ -1627,11 +1672,14 @@
         "tetra_rate": 1.0435992578849722,
         "tets_per_polyhedron_mean": 3.691780821917808,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 17,
         "faces_per_polyhedron_mean": 9.383561643835616,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 36,
         "edge_ratio_mean": 0.4786786322524845,
         "edge_ratio_min": 0.24657987386708605,
+        "edge_ratio_max": 0.8982052200820951,
         "kernel_rate": 97.6027397260274,
         "kernel_ratio_mean": 0.6396132060839514,
         "kernel_ratio_min": 0.0,
@@ -1755,9 +1803,9 @@
             "edge_ratio_mean": 0.31783627842905937
           }
         },
-        "read_time_s": 0.09067760000471026,
-        "build_time_s": 0.30601100000785664,
-        "metrics_time_s": 6.691370199987432
+        "read_time_s": 0.14831610000692308,
+        "build_time_s": 0.35053359996527433,
+        "metrics_time_s": 7.413628100068308
       },
       {
         "algorithm": "edge no merge",
@@ -1766,11 +1814,14 @@
         "tetra_rate": 22.42578849721707,
         "tets_per_polyhedron_mean": 1.956442831215971,
         "tets_per_polyhedron_median": 2.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 7,
         "faces_per_polyhedron_mean": 5.696914700544465,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 14,
         "edge_ratio_mean": 0.5929258522521125,
         "edge_ratio_min": 0.2673060225316136,
+        "edge_ratio_max": 0.9250915620897232,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8983095887492558,
         "kernel_ratio_min": 0.11695901104196564,
@@ -1838,9 +1889,9 @@
             "edge_ratio_mean": 0.28775694318583706
           }
         },
-        "read_time_s": 0.1341643999912776,
-        "build_time_s": 0.022729000018443912,
-        "metrics_time_s": 7.946209799993085
+        "read_time_s": 0.16722429997753352,
+        "build_time_s": 0.02570600004401058,
+        "metrics_time_s": 9.297659200034104
       },
       {
         "algorithm": "edge convexity",
@@ -1849,11 +1900,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 2.9615384615384617,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 8,
         "faces_per_polyhedron_mean": 7.523351648351649,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 14,
         "edge_ratio_mean": 0.5488815730800959,
         "edge_ratio_min": 0.2673060225316136,
+        "edge_ratio_max": 0.9014108635986979,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8086683989731633,
         "kernel_ratio_min": 0.11765802849499682,
@@ -1921,9 +1975,9 @@
             "edge_ratio_mean": 0.4449267012303538
           }
         },
-        "read_time_s": 0.14088699998683296,
-        "build_time_s": 2.404971200012369,
-        "metrics_time_s": 7.489949000009801
+        "read_time_s": 0.17006000003311783,
+        "build_time_s": 3.155991700012237,
+        "metrics_time_s": 8.558491700096056
       }
     ]
   },
@@ -1947,11 +2001,14 @@
         "tetra_rate": 2.065569285486298,
         "tets_per_polyhedron_mean": 3.1619088811995386,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 15,
         "faces_per_polyhedron_mean": 8.323817762399077,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 32,
         "edge_ratio_mean": 0.5358876121257018,
         "edge_ratio_min": 0.2471537754202493,
+        "edge_ratio_max": 0.8664647243251589,
         "kernel_rate": 98.8033448673587,
         "kernel_ratio_mean": 0.684785577757012,
         "kernel_ratio_min": 0.0,
@@ -2075,9 +2132,9 @@
             "edge_ratio_mean": 0.36770537104631346
           }
         },
-        "read_time_s": 0.5611843999940902,
-        "build_time_s": 1.6640569000155665,
-        "metrics_time_s": 36.93441730001359
+        "read_time_s": 0.6997447999892756,
+        "build_time_s": 1.8693146000150591,
+        "metrics_time_s": 39.42488469998352
       },
       {
         "algorithm": "edge no merge",
@@ -2086,11 +2143,14 @@
         "tetra_rate": 20.11764169440518,
         "tets_per_polyhedron_mean": 2.043133966834358,
         "tets_per_polyhedron_median": 2.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 7,
         "faces_per_polyhedron_mean": 5.762996087199553,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 14,
         "edge_ratio_mean": 0.6052399287648739,
         "edge_ratio_min": 0.3398726821219602,
+        "edge_ratio_max": 0.941117483464688,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8754674031030959,
         "kernel_ratio_min": 0.054526494967058164,
@@ -2158,9 +2218,9 @@
             "edge_ratio_mean": 0.44315447109505485
           }
         },
-        "read_time_s": 0.8581865000014659,
-        "build_time_s": 0.13666799999191426,
-        "metrics_time_s": 40.20629989998997
+        "read_time_s": 0.9575723999878392,
+        "build_time_s": 0.2609314000001177,
+        "metrics_time_s": 41.335956900031306
       },
       {
         "algorithm": "edge convexity",
@@ -2169,11 +2229,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3.021215043394407,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 10,
         "faces_per_polyhedron_mean": 7.476236396197823,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.5750945720507659,
         "edge_ratio_min": 0.3064809211601545,
+        "edge_ratio_max": 0.9066957904936985,
         "kernel_rate": 99.95867199338753,
         "kernel_ratio_mean": 0.7753711433284963,
         "kernel_ratio_min": 0.0,
@@ -2257,9 +2320,9 @@
             "edge_ratio_mean": 0.5326883884467429
           }
         },
-        "read_time_s": 0.8547444000141695,
-        "build_time_s": 11.065163099992787,
-        "metrics_time_s": 37.36044109999784
+        "read_time_s": 0.889149299939163,
+        "build_time_s": 11.877431000000797,
+        "metrics_time_s": 38.32845939998515
       }
     ]
   },
@@ -2283,11 +2346,14 @@
         "tetra_rate": 2.1057888384868284,
         "tets_per_polyhedron_mean": 3.2353574794668103,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 14,
         "faces_per_polyhedron_mean": 8.470445671199677,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 30,
         "edge_ratio_mean": 0.5307208932072515,
         "edge_ratio_min": 0.25888405782646673,
+        "edge_ratio_max": 0.9066211733296407,
         "kernel_rate": 98.38427359633769,
         "kernel_ratio_mean": 0.6754497155157996,
         "kernel_ratio_min": 0.0,
@@ -2411,9 +2477,9 @@
             "edge_ratio_mean": 0.34175819894548637
           }
         },
-        "read_time_s": 0.6646257000102196,
-        "build_time_s": 1.8248332999937702,
-        "metrics_time_s": 41.330598100001225
+        "read_time_s": 0.7653685000259429,
+        "build_time_s": 1.9016251000575721,
+        "metrics_time_s": 39.559454099973664
       },
       {
         "algorithm": "edge no merge",
@@ -2422,11 +2488,14 @@
         "tetra_rate": 20.87893794997711,
         "tets_per_polyhedron_mean": 2.012310526756553,
         "tets_per_polyhedron_median": 2,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 7,
         "faces_per_polyhedron_mean": 5.727326019596349,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 14,
         "edge_ratio_mean": 0.6099573465215817,
         "edge_ratio_min": 0.3398726821219602,
+        "edge_ratio_max": 0.9430593713271453,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8797504144226657,
         "kernel_ratio_min": 0.03899784871209632,
@@ -2494,9 +2563,9 @@
             "edge_ratio_mean": 0.4738847168646625
           }
         },
-        "read_time_s": 1.0563072999939322,
-        "build_time_s": 0.1759312000067439,
-        "metrics_time_s": 47.421340800006874
+        "read_time_s": 0.9896712000481784,
+        "build_time_s": 0.1638888999586925,
+        "metrics_time_s": 45.273026300012134
       },
       {
         "algorithm": "edge convexity",
@@ -2505,11 +2574,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3.0021239380309845,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 10,
         "faces_per_polyhedron_mean": 7.468765617191404,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.5766482583494369,
         "edge_ratio_min": 0.3064809211601545,
+        "edge_ratio_max": 0.8673238034200506,
         "kernel_rate": 99.97501249375313,
         "kernel_ratio_mean": 0.7788998835056549,
         "kernel_ratio_min": 0.0,
@@ -2593,9 +2665,9 @@
             "edge_ratio_mean": 0.4861723890963393
           }
         },
-        "read_time_s": 0.9962154000240844,
-        "build_time_s": 13.655434499989497,
-        "metrics_time_s": 46.888792900019325
+        "read_time_s": 0.9833691000239924,
+        "build_time_s": 13.473667899961583,
+        "metrics_time_s": 44.35654930002056
       }
     ]
   },
@@ -2619,11 +2691,14 @@
         "tetra_rate": 1.0255394971292813,
         "tets_per_polyhedron_mean": 3.5955296127562644,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 20,
         "faces_per_polyhedron_mean": 9.190774487471526,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 42,
         "edge_ratio_mean": 0.498846179868578,
         "edge_ratio_min": 0.1949573166984742,
+        "edge_ratio_max": 0.8979433173823714,
         "kernel_rate": 97.50854214123007,
         "kernel_ratio_mean": 0.644224213531149,
         "kernel_ratio_min": 0.0,
@@ -2795,9 +2870,9 @@
             "edge_ratio_mean": 0.22200663131556955
           }
         },
-        "read_time_s": 0.7117078000155743,
-        "build_time_s": 2.002040899998974,
-        "metrics_time_s": 40.13588250000612
+        "read_time_s": 0.752396099967882,
+        "build_time_s": 1.984527499997057,
+        "metrics_time_s": 39.91967299999669
       },
       {
         "algorithm": "edge no merge",
@@ -2806,11 +2881,14 @@
         "tetra_rate": 23.472579687190656,
         "tets_per_polyhedron_mean": 1.9198023565184341,
         "tets_per_polyhedron_median": 2,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 6,
         "faces_per_polyhedron_mean": 5.621892816419613,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 12,
         "edge_ratio_mean": 0.6109952968276718,
         "edge_ratio_min": 0.34213264973723767,
+        "edge_ratio_max": 0.9526807483276424,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8996140989015519,
         "kernel_ratio_min": 0.04542878272507644,
@@ -2870,9 +2948,9 @@
             "edge_ratio_mean": 0.5047592274519832
           }
         },
-        "read_time_s": 1.0039920999843162,
-        "build_time_s": 0.16753049998078495,
-        "metrics_time_s": 46.51118359999964
+        "read_time_s": 1.0267378999851644,
+        "build_time_s": 0.17930119996890426,
+        "metrics_time_s": 51.414822199963965
       },
       {
         "algorithm": "edge convexity",
@@ -2881,11 +2959,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 2.9166185471763484,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 9,
         "faces_per_polyhedron_mean": 7.434807714516688,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.5690381329399653,
         "edge_ratio_min": 0.27083986352291134,
+        "edge_ratio_max": 0.8788454491254336,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8031856685258177,
         "kernel_ratio_min": 0.010041756515025174,
@@ -2961,9 +3042,9 @@
             "edge_ratio_mean": 0.47910066702835413
           }
         },
-        "read_time_s": 0.9756022999936249,
-        "build_time_s": 15.123830900003668,
-        "metrics_time_s": 43.84285240000463
+        "read_time_s": 1.1601147999754176,
+        "build_time_s": 20.590239999932237,
+        "metrics_time_s": 54.76632910000626
       }
     ]
   },
@@ -2987,11 +3068,14 @@
         "tetra_rate": 2.0242914979757085,
         "tets_per_polyhedron_mean": 3.135,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 14,
         "faces_per_polyhedron_mean": 8.27,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 30,
         "edge_ratio_mean": 0.5439815060957988,
         "edge_ratio_min": 0.25271410062890387,
+        "edge_ratio_max": 0.869657712133954,
         "kernel_rate": 98.53846153846153,
         "kernel_ratio_mean": 0.683419094760892,
         "kernel_ratio_min": 0.0,
@@ -3115,9 +3199,9 @@
             "edge_ratio_mean": 0.3397083810965893
           }
         },
-        "read_time_s": 0.7751127000083216,
-        "build_time_s": 2.013513599988073,
-        "metrics_time_s": 42.04308339999989
+        "read_time_s": 0.8937539999606088,
+        "build_time_s": 2.1368295999709517,
+        "metrics_time_s": 51.589627599925734
       },
       {
         "algorithm": "edge no merge",
@@ -3126,11 +3210,14 @@
         "tetra_rate": 19.470003680529995,
         "tets_per_polyhedron_mean": 2.065985130111524,
         "tets_per_polyhedron_median": 2.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 7,
         "faces_per_polyhedron_mean": 5.796383913484285,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 14,
         "edge_ratio_mean": 0.6104617083332067,
         "edge_ratio_min": 0.31482469436246263,
+        "edge_ratio_max": 0.9887353713837609,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8740387260211491,
         "kernel_ratio_min": 0.026798522644366763,
@@ -3198,9 +3285,9 @@
             "edge_ratio_mean": 0.49013258060970377
           }
         },
-        "read_time_s": 0.9852248999814037,
-        "build_time_s": 0.16044780000811443,
-        "metrics_time_s": 44.35560010001063
+        "read_time_s": 1.1135248999344185,
+        "build_time_s": 0.2202578999567777,
+        "metrics_time_s": 55.81585379992612
       },
       {
         "algorithm": "edge convexity",
@@ -3209,11 +3296,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3.0259868828115333,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 11,
         "faces_per_polyhedron_mean": 7.484717237965598,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.5809966035553198,
         "edge_ratio_min": 0.29538909556524573,
+        "edge_ratio_max": 0.8857694738279761,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.7705210382211412,
         "kernel_ratio_min": 2.430901473093417e-10,
@@ -3297,9 +3387,9 @@
             "edge_ratio_mean": 0.5147082371817903
           }
         },
-        "read_time_s": 0.9686152999929618,
-        "build_time_s": 12.154758199991193,
-        "metrics_time_s": 42.011405600002035
+        "read_time_s": 1.0673218999290839,
+        "build_time_s": 14.556315399939194,
+        "metrics_time_s": 50.705825999961235
       }
     ]
   },
@@ -3323,11 +3413,14 @@
         "tetra_rate": 2.0496362858365424,
         "tets_per_polyhedron_mean": 3.196115973741794,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 15,
         "faces_per_polyhedron_mean": 8.39223194748359,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 32,
         "edge_ratio_mean": 0.5310867663847251,
         "edge_ratio_min": 0.2380903210300147,
+        "edge_ratio_max": 0.8786214875168074,
         "kernel_rate": 98.57768052516411,
         "kernel_ratio_mean": 0.6756146370280517,
         "kernel_ratio_min": 0.0,
@@ -3459,9 +3552,9 @@
             "edge_ratio_mean": 0.4252791928706414
           }
         },
-        "read_time_s": 0.682752900000196,
-        "build_time_s": 1.8472156999923754,
-        "metrics_time_s": 39.28239070001291
+        "read_time_s": 0.9086691000266001,
+        "build_time_s": 1.9796995000215247,
+        "metrics_time_s": 48.05508409999311
       },
       {
         "algorithm": "edge no merge",
@@ -3470,11 +3563,14 @@
         "tetra_rate": 20.496362858365426,
         "tets_per_polyhedron_mean": 2.033588583362339,
         "tets_per_polyhedron_median": 2.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 7,
         "faces_per_polyhedron_mean": 5.75583014270797,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 14,
         "edge_ratio_mean": 0.6074675123818176,
         "edge_ratio_min": 0.28856601327421677,
+        "edge_ratio_max": 0.9709106063860189,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8782524748613245,
         "kernel_ratio_min": 0.03283195958772075,
@@ -3542,9 +3638,9 @@
             "edge_ratio_mean": 0.5283633040376664
           }
         },
-        "read_time_s": 0.9230982000008225,
-        "build_time_s": 0.1966074999945704,
-        "metrics_time_s": 42.37645410001278
+        "read_time_s": 1.1759273000061512,
+        "build_time_s": 0.2324731000699103,
+        "metrics_time_s": 50.11906000005547
       },
       {
         "algorithm": "edge convexity",
@@ -3553,11 +3649,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3.0386165648160186,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 10,
         "faces_per_polyhedron_mean": 7.51761799505916,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.574682898096298,
         "edge_ratio_min": 0.28856601327421677,
+        "edge_ratio_max": 0.8978948383890039,
         "kernel_rate": 99.9609933688727,
         "kernel_ratio_mean": 0.7745694755961609,
         "kernel_ratio_min": 0.0,
@@ -3641,9 +3740,9 @@
             "edge_ratio_mean": 0.6206228614486364
           }
         },
-        "read_time_s": 0.9299974000023212,
-        "build_time_s": 12.209548999991966,
-        "metrics_time_s": 39.843903100001626
+        "read_time_s": 1.1509327000239864,
+        "build_time_s": 14.98485630005598,
+        "metrics_time_s": 46.02766989998054
       }
     ]
   },
@@ -3667,11 +3766,14 @@
         "tetra_rate": 1.0487655580493778,
         "tets_per_polyhedron_mean": 3.6384558277654047,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 26,
         "faces_per_polyhedron_mean": 9.276911655530808,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 54,
         "edge_ratio_mean": 0.4949988095412008,
         "edge_ratio_min": 0.21089778732413506,
+        "edge_ratio_max": 0.8877293615351741,
         "kernel_rate": 97.49072011878248,
         "kernel_ratio_mean": 0.6394485818486093,
         "kernel_ratio_min": 0.0,
@@ -3819,9 +3921,9 @@
             "edge_ratio_mean": 0.2129327102279727
           }
         },
-        "read_time_s": 0.7176569000002928,
-        "build_time_s": 1.8341501999821048,
-        "metrics_time_s": 38.47051260000444
+        "read_time_s": 0.8322984999977052,
+        "build_time_s": 2.1968890000134706,
+        "metrics_time_s": 43.468015899998136
       },
       {
         "algorithm": "edge no merge",
@@ -3830,11 +3932,14 @@
         "tetra_rate": 23.36257906549684,
         "tets_per_polyhedron_mean": 1.9302875147695944,
         "tets_per_polyhedron_median": 2,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 7,
         "faces_per_polyhedron_mean": 5.641748719968492,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 14,
         "edge_ratio_mean": 0.6071402463533383,
         "edge_ratio_min": 0.2590593997453667,
+        "edge_ratio_max": 0.9699915840803807,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.9001078113151662,
         "kernel_ratio_min": 0.08247131766602533,
@@ -3902,9 +4007,9 @@
             "edge_ratio_mean": 0.4833390130408971
           }
         },
-        "read_time_s": 0.9673546999983955,
-        "build_time_s": 0.16365219998988323,
-        "metrics_time_s": 47.84542609998607
+        "read_time_s": 1.174233700032346,
+        "build_time_s": 0.19247009989339858,
+        "metrics_time_s": 52.99730190006085
       },
       {
         "algorithm": "edge convexity",
@@ -3913,11 +4018,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 2.9284177820267687,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 9,
         "faces_per_polyhedron_mean": 7.455783938814531,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 18,
         "edge_ratio_mean": 0.564537585392425,
         "edge_ratio_min": 0.2590593997453667,
+        "edge_ratio_max": 0.8982897869120811,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8088680147299896,
         "kernel_ratio_min": 0.0007552889559784998,
@@ -3993,9 +4101,9 @@
             "edge_ratio_mean": 0.4633143569405996
           }
         },
-        "read_time_s": 1.179245000006631,
-        "build_time_s": 16.364714299998013,
-        "metrics_time_s": 43.50099020000198
+        "read_time_s": 1.0947790000354871,
+        "build_time_s": 20.24982110003475,
+        "metrics_time_s": 53.476273700012825
       }
     ]
   },
@@ -4019,11 +4127,14 @@
         "tetra_rate": 2.168573527868164,
         "tets_per_polyhedron_mean": 3.1121782307591794,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 14,
         "faces_per_polyhedron_mean": 8.224356461518358,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 30,
         "edge_ratio_mean": 0.55872323979727,
         "edge_ratio_min": 0.3198076092795083,
+        "edge_ratio_max": 0.8786294851745361,
         "kernel_rate": 98.85665751992683,
         "kernel_ratio_mean": 0.6820898851055537,
         "kernel_ratio_min": 0.0,
@@ -4147,9 +4258,9 @@
             "edge_ratio_mean": 0.385035284276608
           }
         },
-        "read_time_s": 1.6134182999958284,
-        "build_time_s": 3.426043400017079,
-        "metrics_time_s": 81.4762607999728
+        "read_time_s": 1.882875300012529,
+        "build_time_s": 4.12725290004164,
+        "metrics_time_s": 104.08686510007828
       },
       {
         "algorithm": "edge no merge",
@@ -4158,11 +4269,14 @@
         "tetra_rate": 19.62632518106434,
         "tets_per_polyhedron_mean": 2.0667736896910793,
         "tets_per_polyhedron_median": 2.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 7,
         "faces_per_polyhedron_mean": 5.792953835473794,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 14,
         "edge_ratio_mean": 0.6243941448653956,
         "edge_ratio_min": 0.35152451854133654,
+        "edge_ratio_max": 0.9617026895286072,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8722125205672133,
         "kernel_ratio_min": 0.06037822460757007,
@@ -4230,9 +4344,9 @@
             "edge_ratio_mean": 0.5340707289897897
           }
         },
-        "read_time_s": 2.064086300000781,
-        "build_time_s": 0.3373258000065107,
-        "metrics_time_s": 87.08445739999297
+        "read_time_s": 2.3573157999198884,
+        "build_time_s": 0.4019212999846786,
+        "metrics_time_s": 109.20954029995482
       },
       {
         "algorithm": "edge convexity",
@@ -4241,11 +4355,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3.0311804008908685,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 10,
         "faces_per_polyhedron_mean": 7.475787464206173,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 18,
         "edge_ratio_mean": 0.596107324807449,
         "edge_ratio_min": 0.35152451854133654,
+        "edge_ratio_max": 0.8926076596190532,
         "kernel_rate": 99.98727330575883,
         "kernel_ratio_mean": 0.7699205956124896,
         "kernel_ratio_min": 0.0,
@@ -4329,9 +4446,9 @@
             "edge_ratio_mean": 0.5404646367273344
           }
         },
-        "read_time_s": 2.156017100001918,
-        "build_time_s": 23.942155099997763,
-        "metrics_time_s": 81.75862940002116
+        "read_time_s": 2.4747190999332815,
+        "build_time_s": 37.99711539992131,
+        "metrics_time_s": 113.11250069993548
       }
     ]
   },
@@ -4355,11 +4472,14 @@
         "tetra_rate": 2.1210533465292736,
         "tets_per_polyhedron_mean": 3.193542389687655,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 16,
         "faces_per_polyhedron_mean": 8.386836886465048,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 34,
         "edge_ratio_mean": 0.546203846228904,
         "edge_ratio_min": 0.2532521681200708,
+        "edge_ratio_max": 0.911523160270749,
         "kernel_rate": 98.76053544868617,
         "kernel_ratio_mean": 0.6724778026490057,
         "kernel_ratio_min": 0.0,
@@ -4491,9 +4611,9 @@
             "edge_ratio_mean": 0.4074966488354403
           }
         },
-        "read_time_s": 1.7630687000055332,
-        "build_time_s": 3.678678800002672,
-        "metrics_time_s": 87.42482529999688
+        "read_time_s": 2.0111909999977797,
+        "build_time_s": 3.822630500071682,
+        "metrics_time_s": 95.3090107999742
       },
       {
         "algorithm": "edge no merge",
@@ -4502,11 +4622,14 @@
         "tetra_rate": 20.55655818827502,
         "tets_per_polyhedron_mean": 2.0290191754931683,
         "tets_per_polyhedron_median": 2,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 7,
         "faces_per_polyhedron_mean": 5.74516675197858,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 14,
         "edge_ratio_mean": 0.6237876937588008,
         "edge_ratio_min": 0.35387203017618085,
+        "edge_ratio_max": 0.9604842034900974,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.876102898265534,
         "kernel_ratio_min": 0.03634780730719427,
@@ -4574,9 +4697,9 @@
             "edge_ratio_mean": 0.4347470726197987
           }
         },
-        "read_time_s": 2.2588198999874294,
-        "build_time_s": 0.4487035000056494,
-        "metrics_time_s": 95.75050389999524
+        "read_time_s": 2.3823180999606848,
+        "build_time_s": 0.47229520010296255,
+        "metrics_time_s": 106.6914703999646
       },
       {
         "algorithm": "edge convexity",
@@ -4585,11 +4708,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3.006125306265313,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 12,
         "faces_per_polyhedron_mean": 7.462139773655349,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.5926209315694158,
         "edge_ratio_min": 0.3097252362855421,
+        "edge_ratio_max": 0.9353379316703161,
         "kernel_rate": 99.99416637498541,
         "kernel_ratio_mean": 0.7744542244689078,
         "kernel_ratio_min": 0.0,
@@ -4673,9 +4799,9 @@
             "edge_ratio_mean": 0.5307162795432879
           }
         },
-        "read_time_s": 2.291866100014886,
-        "build_time_s": 27.395479500002693,
-        "metrics_time_s": 88.88771519999136
+        "read_time_s": 2.3191850000293925,
+        "build_time_s": 35.0046906999778,
+        "metrics_time_s": 123.65993540000636
       }
     ]
   },
@@ -4699,11 +4825,14 @@
         "tetra_rate": 0.9329868359391641,
         "tets_per_polyhedron_mean": 3.6288165726211643,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 24,
         "faces_per_polyhedron_mean": 9.257633145242329,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 50,
         "edge_ratio_mean": 0.49865211530415576,
         "edge_ratio_min": 0.1921654212517077,
+        "edge_ratio_max": 0.9005672273554183,
         "kernel_rate": 97.41825771044292,
         "kernel_ratio_mean": 0.638024540366147,
         "kernel_ratio_min": 0.0,
@@ -4867,9 +4996,9 @@
             "edge_ratio_mean": 0.2626545626578631
           }
         },
-        "read_time_s": 1.699397600023076,
-        "build_time_s": 3.3410973999998532,
-        "metrics_time_s": 78.21011839999119
+        "read_time_s": 2.0837027999805287,
+        "build_time_s": 4.033110499964096,
+        "metrics_time_s": 101.88918429997284
       },
       {
         "algorithm": "edge no merge",
@@ -4878,11 +5007,14 @@
         "tetra_rate": 23.032846248881693,
         "tets_per_polyhedron_mean": 1.9295519934237566,
         "tets_per_polyhedron_median": 2.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 8,
         "faces_per_polyhedron_mean": 5.644882860665844,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.609901634715822,
         "edge_ratio_min": 0.33621866314275045,
+        "edge_ratio_max": 0.9816055208078848,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8992929086587029,
         "kernel_ratio_min": 0.05602113111490244,
@@ -4958,9 +5090,9 @@
             "edge_ratio_mean": 0.5083190773252674
           }
         },
-        "read_time_s": 2.1444231000205036,
-        "build_time_s": 0.3728385000140406,
-        "metrics_time_s": 88.29564150000806
+        "read_time_s": 3.0250182999297976,
+        "build_time_s": 0.5263321000384167,
+        "metrics_time_s": 111.8493192999158
       },
       {
         "algorithm": "edge convexity",
@@ -4969,11 +5101,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 2.9122828784119106,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 9,
         "faces_per_polyhedron_mean": 7.435732009925558,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 18,
         "edge_ratio_mean": 0.569250607867606,
         "edge_ratio_min": 0.23934212419867396,
+        "edge_ratio_max": 0.9021279609152628,
         "kernel_rate": 99.9937965260546,
         "kernel_ratio_mean": 0.8049233724995445,
         "kernel_ratio_min": 0.0,
@@ -5049,9 +5184,9 @@
             "edge_ratio_mean": 0.455105704023311
           }
         },
-        "read_time_s": 2.036057899997104,
-        "build_time_s": 27.844509399990784,
-        "metrics_time_s": 81.06611009998596
+        "read_time_s": 2.0585661999648437,
+        "build_time_s": 28.49454749992583,
+        "metrics_time_s": 83.24192529998254
       }
     ]
   },
@@ -5075,11 +5210,14 @@
         "tetra_rate": 2.305634246144161,
         "tets_per_polyhedron_mean": 3.1012140808980537,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 15,
         "faces_per_polyhedron_mean": 8.202428161796108,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 32,
         "edge_ratio_mean": 0.5568327666670116,
         "edge_ratio_min": 0.31097009953050714,
+        "edge_ratio_max": 0.9116374300992253,
         "kernel_rate": 98.68830455737906,
         "kernel_ratio_mean": 0.6798728057481992,
         "kernel_ratio_min": 0.0,
@@ -5211,9 +5349,9 @@
             "edge_ratio_mean": 0.3639121896116014
           }
         },
-        "read_time_s": 1.7336985000001732,
-        "build_time_s": 3.7102851000090595,
-        "metrics_time_s": 87.12396400002763
+        "read_time_s": 1.8190642000408843,
+        "build_time_s": 3.9252745000412688,
+        "metrics_time_s": 101.11890949995723
       },
       {
         "algorithm": "edge no merge",
@@ -5222,11 +5360,14 @@
         "tetra_rate": 20.054296506137867,
         "tets_per_polyhedron_mean": 2.0560611576265018,
         "tets_per_polyhedron_median": 2,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 7,
         "faces_per_polyhedron_mean": 5.7713060712696675,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 14,
         "edge_ratio_mean": 0.6219093124077354,
         "edge_ratio_min": 0.32669126684788447,
+        "edge_ratio_max": 0.9718690982742115,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8745688032965446,
         "kernel_ratio_min": 0.04625746988119156,
@@ -5294,9 +5435,9 @@
             "edge_ratio_mean": 0.43120684637630574
           }
         },
-        "read_time_s": 2.359720099979313,
-        "build_time_s": 0.368057299987413,
-        "metrics_time_s": 92.74041810000199
+        "read_time_s": 2.9045331000816077,
+        "build_time_s": 0.4127977999160066,
+        "metrics_time_s": 121.88283519994002
       },
       {
         "algorithm": "edge convexity",
@@ -5305,11 +5446,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3.047482014388489,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 10,
         "faces_per_polyhedron_mean": 7.499880095923261,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.5929113300723792,
         "edge_ratio_min": 0.32669126684788447,
+        "edge_ratio_max": 0.9213819426578941,
         "kernel_rate": 99.98800959232614,
         "kernel_ratio_mean": 0.7676712251727713,
         "kernel_ratio_min": 0.0,
@@ -5393,9 +5537,9 @@
             "edge_ratio_mean": 0.6178665888349584
           }
         },
-        "read_time_s": 2.2995674000121653,
-        "build_time_s": 26.284093099995516,
-        "metrics_time_s": 86.69315659999847
+        "read_time_s": 2.8404893999686465,
+        "build_time_s": 34.38530229998287,
+        "metrics_time_s": 109.25751609995496
       }
     ]
   },
@@ -5419,11 +5563,14 @@
         "tetra_rate": 2.1911885006427485,
         "tets_per_polyhedron_mean": 3.1721964782205747,
         "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 15,
         "faces_per_polyhedron_mean": 8.34439295644115,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 32,
         "edge_ratio_mean": 0.546433627573146,
         "edge_ratio_min": 0.2602016295987264,
+        "edge_ratio_max": 0.8882723053425091,
         "kernel_rate": 98.72721655854185,
         "kernel_ratio_mean": 0.6745215350556727,
         "kernel_ratio_min": 0.0,
@@ -5555,9 +5702,9 @@
             "edge_ratio_mean": 0.43359362732770546
           }
         },
-        "read_time_s": 1.8071230000059586,
-        "build_time_s": 3.6969181000022218,
-        "metrics_time_s": 87.28481069998816
+        "read_time_s": 1.9696621000766754,
+        "build_time_s": 4.316114900051616,
+        "metrics_time_s": 108.2203739999095
       },
       {
         "algorithm": "edge no merge",
@@ -5566,11 +5713,14 @@
         "tetra_rate": 20.739355693194657,
         "tets_per_polyhedron_mean": 2.026044749615248,
         "tets_per_polyhedron_median": 2,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 8,
         "faces_per_polyhedron_mean": 5.732370466832406,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.6213619567091693,
         "edge_ratio_min": 0.3386231626833911,
+        "edge_ratio_max": 0.9513922965289934,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8776652578234206,
         "kernel_ratio_min": 0.038480989002938476,
@@ -5646,9 +5796,9 @@
             "edge_ratio_mean": 0.4168644361039208
           }
         },
-        "read_time_s": 2.3162042999756522,
-        "build_time_s": 0.3787902999902144,
-        "metrics_time_s": 93.88012929999968
+        "read_time_s": 2.8711457999888808,
+        "build_time_s": 0.47293980000540614,
+        "metrics_time_s": 118.45421019999776
       },
       {
         "algorithm": "edge convexity",
@@ -5657,11 +5807,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3.0130281690140843,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 11,
         "faces_per_polyhedron_mean": 7.46443661971831,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 18,
         "edge_ratio_mean": 0.5901707657040799,
         "edge_ratio_min": 0.3386231626833911,
+        "edge_ratio_max": 0.9045001420549471,
         "kernel_rate": 99.99413145539906,
         "kernel_ratio_mean": 0.7731624312549266,
         "kernel_ratio_min": 0.0,
@@ -5753,9 +5906,9 @@
             "edge_ratio_mean": 0.4168644361039208
           }
         },
-        "read_time_s": 2.2750279999745544,
-        "build_time_s": 27.376939100009622,
-        "metrics_time_s": 88.26712000000407
+        "read_time_s": 2.7834200999932364,
+        "build_time_s": 35.359844099963084,
+        "metrics_time_s": 101.1795116000576
       }
     ]
   },
@@ -5779,11 +5932,14 @@
         "tetra_rate": 1.0117234376442352,
         "tets_per_polyhedron_mean": 3.6196872493985564,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 20,
         "faces_per_polyhedron_mean": 9.239374498797114,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 42,
         "edge_ratio_mean": 0.49935179615383724,
         "edge_ratio_min": 0.15450350560230652,
+        "edge_ratio_max": 0.8775684981492182,
         "kernel_rate": 97.41379310344827,
         "kernel_ratio_mean": 0.639323910508961,
         "kernel_ratio_min": 0.0,
@@ -5947,9 +6103,9 @@
             "edge_ratio_mean": 0.3166636800132346
           }
         },
-        "read_time_s": 1.9277986999950372,
-        "build_time_s": 3.8631243999989238,
-        "metrics_time_s": 85.91300319999573
+        "read_time_s": 2.301458900095895,
+        "build_time_s": 4.306425699964166,
+        "metrics_time_s": 99.76911190000828
       },
       {
         "algorithm": "edge no merge",
@@ -5958,11 +6114,14 @@
         "tetra_rate": 23.024093049016894,
         "tets_per_polyhedron_mean": 1.9306718944929602,
         "tets_per_polyhedron_median": 2,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 7,
         "faces_per_polyhedron_mean": 5.648903938691856,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 14,
         "edge_ratio_mean": 0.6107077383559076,
         "edge_ratio_min": 0.2866458377092101,
+        "edge_ratio_max": 0.969165915942735,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8979804140034345,
         "kernel_ratio_min": 0.09676550739437326,
@@ -6030,9 +6189,9 @@
             "edge_ratio_mean": 0.5131200004262713
           }
         },
-        "read_time_s": 2.4626808000029996,
-        "build_time_s": 0.395527700020466,
-        "metrics_time_s": 100.02832899999339
+        "read_time_s": 2.7999704000540078,
+        "build_time_s": 0.47634180006571114,
+        "metrics_time_s": 126.8125242999522
       },
       {
         "algorithm": "edge convexity",
@@ -6041,11 +6200,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 2.9183728448275863,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 11,
         "faces_per_polyhedron_mean": 7.446336206896552,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.569714155324771,
         "edge_ratio_min": 0.2866458377092099,
+        "edge_ratio_max": 0.900358707132701,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8018943072470366,
         "kernel_ratio_min": 0.005212160707679634,
@@ -6129,9 +6291,9 @@
             "edge_ratio_mean": 0.5254978401554181
           }
         },
-        "read_time_s": 2.3831152000057045,
-        "build_time_s": 32.28890610000235,
-        "metrics_time_s": 94.12907629998517
+        "read_time_s": 2.685062399948947,
+        "build_time_s": 42.09420040005352,
+        "metrics_time_s": 117.18509470007848
       }
     ]
   },
@@ -6155,11 +6317,14 @@
         "tetra_rate": 2.3468097785463073,
         "tets_per_polyhedron_mean": 3.080986139706663,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 16,
         "faces_per_polyhedron_mean": 8.161972279413325,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 34,
         "edge_ratio_mean": 0.5766499593515327,
         "edge_ratio_min": 0.26627679743767807,
+        "edge_ratio_max": 0.9097996721677188,
         "kernel_rate": 98.96949886443232,
         "kernel_ratio_mean": 0.6735828379848537,
         "kernel_ratio_min": 0.0,
@@ -6299,9 +6464,9 @@
             "edge_ratio_mean": 0.42479828369964945
           }
         },
-        "read_time_s": 12.706852800009074,
-        "build_time_s": 21.110948600020492,
-        "metrics_time_s": 509.2408715999918
+        "read_time_s": 14.76875889999792,
+        "build_time_s": 23.94863510003779,
+        "metrics_time_s": 575.5502634000732
       },
       {
         "algorithm": "edge no merge",
@@ -6310,11 +6475,14 @@
         "tetra_rate": 18.952564336620636,
         "tets_per_polyhedron_mean": 2.091096368966585,
         "tets_per_polyhedron_median": 2,
+        "tets_per_polyhedron_min": 1,
         "tets_per_polyhedron_max": 8,
         "faces_per_polyhedron_mean": 5.825514474432944,
+        "faces_per_polyhedron_min": 4,
         "faces_per_polyhedron_max": 16,
         "edge_ratio_mean": 0.6410331807363778,
         "edge_ratio_min": 0.3122955650432979,
+        "edge_ratio_max": 0.9863197293088583,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.8693760437185026,
         "kernel_ratio_min": 0.018751331016552596,
@@ -6390,9 +6558,9 @@
             "edge_ratio_mean": 0.527887898468596
           }
         },
-        "read_time_s": 20.119413800013717,
-        "build_time_s": 3.269456200010609,
-        "metrics_time_s": 526.6361194000056
+        "read_time_s": 23.306499299942516,
+        "build_time_s": 3.87605960003566,
+        "metrics_time_s": 613.4320743000135
       },
       {
         "algorithm": "edge convexity",
@@ -6401,11 +6569,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3.051002606356146,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 12,
         "faces_per_polyhedron_mean": 7.492937615604506,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 20,
         "edge_ratio_mean": 0.6140791513257843,
         "edge_ratio_min": 0.31023433182396687,
+        "edge_ratio_max": 0.9104755126241266,
         "kernel_rate": 99.97687909870523,
         "kernel_ratio_mean": 0.7614828948444564,
         "kernel_ratio_min": 0.0,
@@ -6505,9 +6676,9 @@
             "edge_ratio_mean": 0.5695265170920807
           }
         },
-        "read_time_s": 21.04521549999481,
-        "build_time_s": 149.6884171999991,
-        "metrics_time_s": 506.10642820000066
+        "read_time_s": 23.140195399988443,
+        "build_time_s": 173.78776020009536,
+        "metrics_time_s": 604.9976061000489
       }
     ]
   },
@@ -6528,11 +6699,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 2.959404600811908,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 4,
         "faces_per_polyhedron_mean": 7.918809201623816,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 10,
         "edge_ratio_mean": 0.6632108028384681,
         "edge_ratio_min": 0.5773502691896255,
+        "edge_ratio_max": 0.7071067811865476,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.925575101488498,
         "kernel_ratio_min": 0.4999999999999971,
@@ -6568,9 +6742,9 @@
             "edge_ratio_mean": 0.5773502691896256
           }
         },
-        "read_time_s": 0.1487840000190772,
-        "build_time_s": 0.30186540001886897,
-        "metrics_time_s": 4.779630100005306
+        "read_time_s": 0.12335759995039552,
+        "build_time_s": 0.4147127999458462,
+        "metrics_time_s": 6.095522999996319
       },
       {
         "algorithm": "edge no merge",
@@ -6579,11 +6753,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 6,
         "tets_per_polyhedron_median": 6,
+        "tets_per_polyhedron_min": 6,
         "tets_per_polyhedron_max": 6,
         "faces_per_polyhedron_mean": 12,
+        "faces_per_polyhedron_min": 12,
         "faces_per_polyhedron_max": 12,
         "edge_ratio_mean": 0.9999999999999994,
         "edge_ratio_min": 0.999999999999999,
+        "edge_ratio_max": 1.0,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 1.0,
         "kernel_ratio_min": 1.0,
@@ -6603,9 +6780,9 @@
             "edge_ratio_mean": 0.9999999999999994
           }
         },
-        "read_time_s": 0.1178172999934759,
-        "build_time_s": 0.01757940000970848,
-        "metrics_time_s": 2.6482474000076763
+        "read_time_s": 0.14103229995816946,
+        "build_time_s": 0.030985699966549873,
+        "metrics_time_s": 3.1979103999910876
       },
       {
         "algorithm": "edge convexity",
@@ -6614,11 +6791,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 6,
         "tets_per_polyhedron_median": 6,
+        "tets_per_polyhedron_min": 6,
         "tets_per_polyhedron_max": 6,
         "faces_per_polyhedron_mean": 12,
+        "faces_per_polyhedron_min": 12,
         "faces_per_polyhedron_max": 12,
         "edge_ratio_mean": 0.9999999999999994,
         "edge_ratio_min": 0.999999999999999,
+        "edge_ratio_max": 1.0,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 1.0,
         "kernel_ratio_min": 1.0,
@@ -6638,9 +6818,9 @@
             "edge_ratio_mean": 0.9999999999999994
           }
         },
-        "read_time_s": 0.11703160000615753,
-        "build_time_s": 0.017747300007613376,
-        "metrics_time_s": 2.4820566999842413
+        "read_time_s": 0.1611694999737665,
+        "build_time_s": 0.024437300045974553,
+        "metrics_time_s": 3.1999265999766067
       }
     ]
   },
@@ -6661,11 +6841,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 4,
         "faces_per_polyhedron_mean": 8,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 10,
         "edge_ratio_mean": 0.6768534928669527,
         "edge_ratio_min": 0.5773502691896258,
+        "edge_ratio_max": 0.7071067811865475,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.94171142578125,
         "kernel_ratio_min": 0.49999999999999406,
@@ -6701,9 +6884,9 @@
             "edge_ratio_mean": 0.5773502691896258
           }
         },
-        "read_time_s": 0.5365440000023227,
-        "build_time_s": 1.7868079999752808,
-        "metrics_time_s": 25.152676000026986
+        "read_time_s": 0.55327929998748,
+        "build_time_s": 1.9428448000689968,
+        "metrics_time_s": 32.13539790001232
       },
       {
         "algorithm": "edge no merge",
@@ -6712,11 +6895,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 6,
         "tets_per_polyhedron_median": 6.0,
+        "tets_per_polyhedron_min": 6,
         "tets_per_polyhedron_max": 6,
         "faces_per_polyhedron_mean": 12,
+        "faces_per_polyhedron_min": 12,
         "faces_per_polyhedron_max": 12,
         "edge_ratio_mean": 1.0,
         "edge_ratio_min": 1.0,
+        "edge_ratio_max": 1.0,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 1.0,
         "kernel_ratio_min": 1.0,
@@ -6736,9 +6922,9 @@
             "edge_ratio_mean": 1.0
           }
         },
-        "read_time_s": 0.7377838000247721,
-        "build_time_s": 0.10243810000247322,
-        "metrics_time_s": 14.090268799976911
+        "read_time_s": 0.9885801000054926,
+        "build_time_s": 0.13283500005491078,
+        "metrics_time_s": 17.39232240000274
       },
       {
         "algorithm": "edge convexity",
@@ -6747,11 +6933,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 6,
         "tets_per_polyhedron_median": 6.0,
+        "tets_per_polyhedron_min": 6,
         "tets_per_polyhedron_max": 6,
         "faces_per_polyhedron_mean": 12,
+        "faces_per_polyhedron_min": 12,
         "faces_per_polyhedron_max": 12,
         "edge_ratio_mean": 1.0,
         "edge_ratio_min": 1.0,
+        "edge_ratio_max": 1.0,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 1.0,
         "kernel_ratio_min": 1.0,
@@ -6771,9 +6960,9 @@
             "edge_ratio_mean": 1.0
           }
         },
-        "read_time_s": 0.8554921000031754,
-        "build_time_s": 0.10952309999265708,
-        "metrics_time_s": 14.109369800018612
+        "read_time_s": 0.9709830000065267,
+        "build_time_s": 0.12322389998007566,
+        "metrics_time_s": 17.559407700086012
       }
     ]
   },
@@ -6794,11 +6983,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 3,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 4,
         "faces_per_polyhedron_mean": 8,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 10,
         "edge_ratio_mean": 0.6814525134545132,
         "edge_ratio_min": 0.5773502691896254,
+        "edge_ratio_max": 0.7071067811865476,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.9505722924090271,
         "kernel_ratio_min": 0.49999999999999284,
@@ -6834,9 +7026,9 @@
             "edge_ratio_mean": 0.5773502691896255
           }
         },
-        "read_time_s": 1.4883119000005536,
-        "build_time_s": 3.863318799994886,
-        "metrics_time_s": 56.43702869999106
+        "read_time_s": 1.626511099981144,
+        "build_time_s": 4.261845300090499,
+        "metrics_time_s": 72.89165050000884
       },
       {
         "algorithm": "edge no merge",
@@ -6845,11 +7037,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 6,
         "tets_per_polyhedron_median": 6,
+        "tets_per_polyhedron_min": 6,
         "tets_per_polyhedron_max": 6,
         "faces_per_polyhedron_mean": 12,
+        "faces_per_polyhedron_min": 12,
         "faces_per_polyhedron_max": 12,
         "edge_ratio_mean": 0.9999999999999987,
         "edge_ratio_min": 0.9999999999999977,
+        "edge_ratio_max": 1.0,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 1.0,
         "kernel_ratio_min": 1.0,
@@ -6869,9 +7064,9 @@
             "edge_ratio_mean": 0.9999999999999987
           }
         },
-        "read_time_s": 2.0435606999963056,
-        "build_time_s": 0.2593369999958668,
-        "metrics_time_s": 31.790617799997563
+        "read_time_s": 2.400027700001374,
+        "build_time_s": 0.28518430003896356,
+        "metrics_time_s": 40.075651600025594
       },
       {
         "algorithm": "edge convexity",
@@ -6880,11 +7075,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 6,
         "tets_per_polyhedron_median": 6,
+        "tets_per_polyhedron_min": 6,
         "tets_per_polyhedron_max": 6,
         "faces_per_polyhedron_mean": 12,
+        "faces_per_polyhedron_min": 12,
         "faces_per_polyhedron_max": 12,
         "edge_ratio_mean": 0.9999999999999987,
         "edge_ratio_min": 0.9999999999999977,
+        "edge_ratio_max": 1.0,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 1.0,
         "kernel_ratio_min": 1.0,
@@ -6904,9 +7102,9 @@
             "edge_ratio_mean": 0.9999999999999987
           }
         },
-        "read_time_s": 2.0281495999952313,
-        "build_time_s": 0.2750432000029832,
-        "metrics_time_s": 31.57932679998339
+        "read_time_s": 2.383172500063665,
+        "build_time_s": 0.3193605999695137,
+        "metrics_time_s": 45.84045190003235
       }
     ]
   },
@@ -6927,11 +7125,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 2.9793103448275864,
         "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
         "tets_per_polyhedron_max": 4,
         "faces_per_polyhedron_mean": 7.958620689655173,
+        "faces_per_polyhedron_min": 6,
         "faces_per_polyhedron_max": 10,
         "edge_ratio_mean": 0.6768827388114443,
         "edge_ratio_min": 0.577350269189625,
+        "edge_ratio_max": 0.7071067811865476,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 0.9469401873137505,
         "kernel_ratio_min": 0.49999999999998496,
@@ -6967,9 +7168,9 @@
             "edge_ratio_mean": 0.5773502691896256
           }
         },
-        "read_time_s": 9.251164999994216,
-        "build_time_s": 18.792099000012968,
-        "metrics_time_s": 284.16638160002185
+        "read_time_s": 10.56384810002055,
+        "build_time_s": 21.90001680003479,
+        "metrics_time_s": 364.74028859997634
       },
       {
         "algorithm": "edge no merge",
@@ -6978,11 +7179,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 6,
         "tets_per_polyhedron_median": 6.0,
+        "tets_per_polyhedron_min": 6,
         "tets_per_polyhedron_max": 6,
         "faces_per_polyhedron_mean": 12,
+        "faces_per_polyhedron_min": 12,
         "faces_per_polyhedron_max": 12,
         "edge_ratio_mean": 0.9999999999999989,
         "edge_ratio_min": 0.999999999999996,
+        "edge_ratio_max": 1.0,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 1.0,
         "kernel_ratio_min": 1.0,
@@ -7002,9 +7206,9 @@
             "edge_ratio_mean": 0.9999999999999989
           }
         },
-        "read_time_s": 14.934457700001076,
-        "build_time_s": 1.6449950000096578,
-        "metrics_time_s": 159.76585769999656
+        "read_time_s": 17.27161550009623,
+        "build_time_s": 1.9202308999374509,
+        "metrics_time_s": 204.73010179994162
       },
       {
         "algorithm": "edge convexity",
@@ -7013,11 +7217,14 @@
         "tetra_rate": 0.0,
         "tets_per_polyhedron_mean": 6,
         "tets_per_polyhedron_median": 6.0,
+        "tets_per_polyhedron_min": 6,
         "tets_per_polyhedron_max": 6,
         "faces_per_polyhedron_mean": 12,
+        "faces_per_polyhedron_min": 12,
         "faces_per_polyhedron_max": 12,
         "edge_ratio_mean": 0.9999999999999989,
         "edge_ratio_min": 0.999999999999996,
+        "edge_ratio_max": 1.0,
         "kernel_rate": 100.0,
         "kernel_ratio_mean": 1.0,
         "kernel_ratio_min": 1.0,
@@ -7037,9 +7244,9 @@
             "edge_ratio_mean": 0.9999999999999989
           }
         },
-        "read_time_s": 15.139526099985233,
-        "build_time_s": 2.0634528000082355,
-        "metrics_time_s": 160.5316438000009
+        "read_time_s": 17.19590579997748,
+        "build_time_s": 2.416563699953258,
+        "metrics_time_s": 164.78402250004
       }
     ]
   }
