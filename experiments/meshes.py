@@ -1,6 +1,6 @@
-# Input meshes of the experiments: generation of quality and grid meshes of the
-# unit cube with TetGen, reading of TetGen files, tetrahedron quality, and the
-# catalog of the definitive meshes (experiments/meshes.json, written by
+# Input meshes of the experiments: generation of quality, grid and random meshes
+# of the unit cube with TetGen, reading of TetGen files, tetrahedron quality, and
+# the catalog of the definitive meshes (experiments/meshes.json, written by
 # notebooks/mesh_generation.ipynb together with the files in data/input/).
 
 import json
@@ -67,6 +67,24 @@ def grid_mesh(name, n, out=GENERATED, tetgen=TETGEN_151):
     with open(node, "w") as f:
         f.write(f"{n ** 3} 3 0 0\n")
         points = ((x, y, z) for z in coords for y in coords for x in coords)
+        for i, (x, y, z) in enumerate(points):
+            f.write(f"{i} {x:.17g} {y:.17g} {z:.17g}\n")
+    subprocess.run([str(tetgen), "-fzennQ", str(node)], check=True, capture_output=True)
+    return out / f"{name}.1"
+
+
+# Delaunay tetrahedralization of n points of the unit cube: its 8 corners plus
+# n - 8 uniformly random points (fixed seed, so it is reproducible). TetGen adds
+# no points, so the mesh keeps the slivers of a random point set: the
+# bad-quality reference (TetGen's refinement -q/-a always gives good
+# tetrahedra, even with -q4). Returns the path without extension.
+def random_mesh(name, n, seed=0, out=GENERATED, tetgen=TETGEN_151):
+    out.mkdir(parents=True, exist_ok=True)
+    rng = np.random.default_rng(seed)
+    points = np.vstack([np.array(CUBE_VERTICES, dtype=float), rng.random((n - 8, 3))])
+    node = out / f"{name}.node"
+    with open(node, "w") as f:
+        f.write(f"{n} 3 0 0\n")
         for i, (x, y, z) in enumerate(points):
             f.write(f"{i} {x:.17g} {y:.17g} {z:.17g}\n")
     subprocess.run([str(tetgen), "-fzennQ", str(node)], check=True, capture_output=True)
@@ -149,7 +167,7 @@ def tetra_quality(pts, tets, ratio_bound, angle_bound):
 # ------------------------------------------------------------------- catalog
 
 # Generation parameters stored with the results of each experiment
-PARAMS = ("tetgen", "target_points", "q", "angle", "a", "points_per_axis")
+PARAMS = ("tetgen", "target_points", "q", "angle", "a", "points_per_axis", "seed")
 
 
 # Catalog entries whose fields equal the given values,
