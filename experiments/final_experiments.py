@@ -1,6 +1,6 @@
 # Final experiments: Polylla 3D Face (criterion are1, the best one in Alvarez's
 # thesis) and Edge (without and with the merge phase of single tetrahedra) on
-# every mesh of the catalog (experiments/meshes.json: quality and grid meshes),
+# every mesh of the catalog (experiments/meshes.json: quality, grid and random meshes),
 # with the same metrics for every run. Times are measured separately for
 # reading the mesh, building the polyhedral mesh and computing the metrics.
 # The polyhedral mesh of each run is exported for Camaron to data/output/final/.
@@ -122,8 +122,15 @@ def report(results):
 
 
 if __name__ == "__main__":
-    # Mesh names to run only those; by default, every mesh of the catalog
-    entries = [m for m in catalog() if not sys.argv[1:] or m["mesh"] in sys.argv[1:]]
+    # Mesh names to run only those (their results replace or are added to the
+    # existing ones); by default, every mesh of the catalog
+    names = sys.argv[1:]
+    entries = [m for m in catalog() if not names or m["mesh"] in names]
+    order = {m["mesh"]: i for i, m in enumerate(catalog())}
+    previous = []
+    if names and RESULTS.exists():
+        with open(RESULTS, encoding="utf-8") as f:
+            previous = [r for r in json.load(f) if r["mesh"] not in names]
     OUT.mkdir(parents=True, exist_ok=True)
     results = []
     for entry in entries:
@@ -136,6 +143,7 @@ if __name__ == "__main__":
         results.append(dict(mesh=entry["mesh"], type=entry["type"], params=params(entry),
                             points=mesh.n_nodes, tetrahedra=mesh.n_tetrahedrons, runs=runs))
         print("done", entry["mesh"], flush=True)
+        merged = sorted(previous + results, key=lambda r: order.get(r["mesh"], len(order)))
         with open(RESULTS, "w", encoding="utf-8") as f:   # saved after each mesh
-            json.dump(results, f, ensure_ascii=False, indent=2)
+            json.dump(merged, f, ensure_ascii=False, indent=2)
     report(results)

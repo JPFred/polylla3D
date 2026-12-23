@@ -7249,5 +7249,1777 @@
         "metrics_time_s": 164.78402250004
       }
     ]
+  },
+  {
+    "mesh": "1000random",
+    "type": "random",
+    "params": {
+      "tetgen": "1.5.1",
+      "target_points": 1000,
+      "seed": 0
+    },
+    "points": 1000,
+    "tetrahedra": 6457,
+    "runs": [
+      {
+        "algorithm": "face are1",
+        "polyhedra": 1827,
+        "reduction_pct": 71.70512621960663,
+        "tetra_rate": 3.2058231376800372,
+        "tets_per_polyhedron_mean": 3.534209085933224,
+        "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 1,
+        "tets_per_polyhedron_max": 27,
+        "faces_per_polyhedron_mean": 9.067323481116585,
+        "faces_per_polyhedron_min": 4,
+        "faces_per_polyhedron_max": 54,
+        "edge_ratio_mean": 0.26324795265046563,
+        "edge_ratio_min": 0.008329044526577177,
+        "edge_ratio_max": 0.6886223047483764,
+        "kernel_rate": 94.47181171319103,
+        "kernel_ratio_mean": 0.5601830896499781,
+        "kernel_ratio_min": 0.0,
+        "solidity_mean": 0.8265579980234404,
+        "convex_pct": 24.192665571975915,
+        "area_index_mean": 0.9994256658171686,
+        "non_simple_polyhedra": 470,
+        "validate_errors": 0,
+        "non_manifold_polyhedra": 25,
+        "by_size": {
+          "1": {
+            "polyhedra": 207,
+            "convex_pct": 100.0,
+            "solidity_mean": 0.9999999999999986,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 1.0,
+            "edge_ratio_mean": 0.3786767285542193
+          },
+          "2": {
+            "polyhedra": 514,
+            "convex_pct": 39.688715953307394,
+            "solidity_mean": 0.9003060249182426,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7893393636297773,
+            "edge_ratio_mean": 0.3136009989251137
+          },
+          "3": {
+            "polyhedra": 407,
+            "convex_pct": 7.371007371007371,
+            "solidity_mean": 0.8470791397455644,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.6062781715394173,
+            "edge_ratio_mean": 0.25449875406066175
+          },
+          "4": {
+            "polyhedra": 254,
+            "convex_pct": 0.3937007874015748,
+            "solidity_mean": 0.773795679174892,
+            "kernel_rate": 98.03149606299213,
+            "kernel_ratio_mean": 0.4009752066595881,
+            "edge_ratio_mean": 0.23422549045827262
+          },
+          "5": {
+            "polyhedra": 167,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.724217732113771,
+            "kernel_rate": 95.80838323353294,
+            "kernel_ratio_mean": 0.23589251367914513,
+            "edge_ratio_mean": 0.1949931342758569
+          },
+          "6": {
+            "polyhedra": 116,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6800645547541708,
+            "kernel_rate": 92.24137931034483,
+            "kernel_ratio_mean": 0.1399437999845198,
+            "edge_ratio_mean": 0.1949990455864371
+          },
+          "7": {
+            "polyhedra": 52,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6778853119467648,
+            "kernel_rate": 75.0,
+            "kernel_ratio_mean": 0.09427225877535561,
+            "edge_ratio_mean": 0.16405143043677833
+          },
+          "8": {
+            "polyhedra": 45,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6320012099117458,
+            "kernel_rate": 51.111111111111114,
+            "kernel_ratio_mean": 0.022495693358150853,
+            "edge_ratio_mean": 0.15126702169832784
+          },
+          "9": {
+            "polyhedra": 23,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5943030826565296,
+            "kernel_rate": 43.47826086956522,
+            "kernel_ratio_mean": 0.019854697391015075,
+            "edge_ratio_mean": 0.11647619424824415
+          },
+          "10": {
+            "polyhedra": 15,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5883952284677055,
+            "kernel_rate": 26.666666666666668,
+            "kernel_ratio_mean": 0.004807278022343997,
+            "edge_ratio_mean": 0.1618084780943644
+          },
+          "11": {
+            "polyhedra": 9,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5031177874731751,
+            "kernel_rate": 22.22222222222222,
+            "kernel_ratio_mean": 0.003143541347304137,
+            "edge_ratio_mean": 0.14142087476426843
+          },
+          "12": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5658165500348009,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.00023590861896787552,
+            "edge_ratio_mean": 0.07266035924095939
+          },
+          "13": {
+            "polyhedra": 9,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5056889695223072,
+            "kernel_rate": 33.333333333333336,
+            "kernel_ratio_mean": 0.0035404828440296645,
+            "edge_ratio_mean": 0.08159328278582641
+          },
+          "14": {
+            "polyhedra": 2,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6048251634356618,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.07619541283890667
+          },
+          "15": {
+            "polyhedra": 2,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.3699590792537013,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.06646054387388838
+          },
+          "16": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6004148255712212,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.06902624384089044
+          },
+          "19": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.539858340374431,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.1891263316736771
+          },
+          "25": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.1652369843840113,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.02254069020480908
+          },
+          "27": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.1418575854197246,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.029440088384365803
+          }
+        },
+        "read_time_s": 0.14412059999995108,
+        "build_time_s": 0.4353541000000405,
+        "metrics_time_s": 10.805221900000106
+      },
+      {
+        "algorithm": "edge no merge",
+        "polyhedra": 3834,
+        "reduction_pct": 40.622580145578446,
+        "tetra_rate": 32.894533064890815,
+        "tets_per_polyhedron_mean": 1.6841418883672405,
+        "tets_per_polyhedron_median": 1.0,
+        "tets_per_polyhedron_min": 1,
+        "tets_per_polyhedron_max": 8,
+        "faces_per_polyhedron_mean": 5.245174752217006,
+        "faces_per_polyhedron_min": 4,
+        "faces_per_polyhedron_max": 18,
+        "edge_ratio_mean": 0.3910995876157657,
+        "edge_ratio_min": 0.015077697189906583,
+        "edge_ratio_max": 0.8352719892404289,
+        "kernel_rate": 100.0,
+        "kernel_ratio_mean": 0.8819515017771579,
+        "kernel_ratio_min": 3.655487422099172e-05,
+        "solidity_mean": 0.9369584603716866,
+        "convex_pct": 72.9264475743349,
+        "area_index_mean": 1.0006872140363645,
+        "non_simple_polyhedra": 33,
+        "validate_errors": 0,
+        "non_manifold_polyhedra": 0,
+        "by_size": {
+          "1": {
+            "polyhedra": 2124,
+            "convex_pct": 100.0,
+            "solidity_mean": 0.9999999999999996,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 1.0,
+            "edge_ratio_mean": 0.42108077388206494
+          },
+          "2": {
+            "polyhedra": 1072,
+            "convex_pct": 42.53731343283582,
+            "solidity_mean": 0.8773469588652503,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7854567059946318,
+            "edge_ratio_mean": 0.3641617552081262
+          },
+          "3": {
+            "polyhedra": 426,
+            "convex_pct": 30.046948356807512,
+            "solidity_mean": 0.8263346947002534,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.6423467934603952,
+            "edge_ratio_mean": 0.33686921809389747
+          },
+          "4": {
+            "polyhedra": 165,
+            "convex_pct": 47.27272727272727,
+            "solidity_mean": 0.8713951176408657,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7098966936815395,
+            "edge_ratio_mean": 0.35655781924493946
+          },
+          "5": {
+            "polyhedra": 35,
+            "convex_pct": 25.714285714285715,
+            "solidity_mean": 0.7493894200213896,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.5722253355092649,
+            "edge_ratio_mean": 0.2788684327532649
+          },
+          "6": {
+            "polyhedra": 9,
+            "convex_pct": 11.11111111111111,
+            "solidity_mean": 0.6259644559232346,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.5100150423812573,
+            "edge_ratio_mean": 0.2546555690561971
+          },
+          "7": {
+            "polyhedra": 2,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.05138975999376756,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.0008304855132121931,
+            "edge_ratio_mean": 0.09416083740338578
+          },
+          "8": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.01893348440273345,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 9.742051359749705e-05,
+            "edge_ratio_mean": 0.13990958413631896
+          }
+        },
+        "read_time_s": 0.1892571000003045,
+        "build_time_s": 0.036271899999974266,
+        "metrics_time_s": 15.684612700000343
+      },
+      {
+        "algorithm": "edge convexity",
+        "polyhedra": 2175,
+        "reduction_pct": 66.31562645191265,
+        "tetra_rate": 0.0,
+        "tets_per_polyhedron_mean": 2.968735632183908,
+        "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 2,
+        "tets_per_polyhedron_max": 10,
+        "faces_per_polyhedron_mean": 7.416091954022988,
+        "faces_per_polyhedron_min": 6,
+        "faces_per_polyhedron_max": 18,
+        "edge_ratio_mean": 0.3206814311094158,
+        "edge_ratio_min": 0.014053429381904623,
+        "edge_ratio_max": 0.7600252563394853,
+        "kernel_rate": 99.9080459770115,
+        "kernel_ratio_mean": 0.7284119291484064,
+        "kernel_ratio_min": 0.0,
+        "solidity_mean": 0.8812156123819543,
+        "convex_pct": 34.57471264367816,
+        "area_index_mean": 0.9987903253701912,
+        "non_simple_polyhedra": 33,
+        "validate_errors": 0,
+        "non_manifold_polyhedra": 0,
+        "by_size": {
+          "2": {
+            "polyhedra": 964,
+            "convex_pct": 47.614107883817425,
+            "solidity_mean": 0.8969308852577383,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.8181047208961576,
+            "edge_ratio_mean": 0.3490842670878091
+          },
+          "3": {
+            "polyhedra": 687,
+            "convex_pct": 31.149927219796215,
+            "solidity_mean": 0.8804244235954902,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7228412239287726,
+            "edge_ratio_mean": 0.30668745882237247
+          },
+          "4": {
+            "polyhedra": 290,
+            "convex_pct": 17.24137931034483,
+            "solidity_mean": 0.8605053578071706,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.6115214325459739,
+            "edge_ratio_mean": 0.29808648799036447
+          },
+          "5": {
+            "polyhedra": 150,
+            "convex_pct": 16.0,
+            "solidity_mean": 0.8599228955816111,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.59412010654384,
+            "edge_ratio_mean": 0.28628394974512206
+          },
+          "6": {
+            "polyhedra": 47,
+            "convex_pct": 10.638297872340425,
+            "solidity_mean": 0.8268018734879976,
+            "kernel_rate": 97.87234042553192,
+            "kernel_ratio_mean": 0.4496526215806396,
+            "edge_ratio_mean": 0.2474589653198572
+          },
+          "7": {
+            "polyhedra": 24,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.796373700166957,
+            "kernel_rate": 95.83333333333333,
+            "kernel_ratio_mean": 0.3184114379595859,
+            "edge_ratio_mean": 0.24272218346650945
+          },
+          "8": {
+            "polyhedra": 10,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.802850239151432,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.28599927083041266,
+            "edge_ratio_mean": 0.24358078001687866
+          },
+          "9": {
+            "polyhedra": 2,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.9190380984450652,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.43297323489266926,
+            "edge_ratio_mean": 0.33070528160199597
+          },
+          "10": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.7767809845207198,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.09035579150304354,
+            "edge_ratio_mean": 0.3297988637852988
+          }
+        },
+        "read_time_s": 0.1982109999999011,
+        "build_time_s": 6.331783000000087,
+        "metrics_time_s": 11.860432599999967
+      }
+    ]
+  },
+  {
+    "mesh": "5000random",
+    "type": "random",
+    "params": {
+      "tetgen": "1.5.1",
+      "target_points": 5000,
+      "seed": 0
+    },
+    "points": 5000,
+    "tetrahedra": 33149,
+    "runs": [
+      {
+        "algorithm": "face are1",
+        "polyhedra": 9313,
+        "reduction_pct": 71.90563817913059,
+        "tetra_rate": 3.040815710881173,
+        "tets_per_polyhedron_mean": 3.559433050574466,
+        "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 1,
+        "tets_per_polyhedron_max": 24,
+        "faces_per_polyhedron_mean": 9.118651347578654,
+        "faces_per_polyhedron_min": 4,
+        "faces_per_polyhedron_max": 50,
+        "edge_ratio_mean": 0.26674810280069255,
+        "edge_ratio_min": 0.005052280350407249,
+        "edge_ratio_max": 0.739784896741648,
+        "kernel_rate": 95.40427359604854,
+        "kernel_ratio_mean": 0.5661127297870262,
+        "kernel_ratio_min": 0.0,
+        "solidity_mean": 0.83550107944096,
+        "convex_pct": 24.84698808117685,
+        "area_index_mean": 0.9994888106460483,
+        "non_simple_polyhedra": 2372,
+        "validate_errors": 0,
+        "non_manifold_polyhedra": 79,
+        "by_size": {
+          "1": {
+            "polyhedra": 1008,
+            "convex_pct": 100.0,
+            "solidity_mean": 0.9999999999999972,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 1.0,
+            "edge_ratio_mean": 0.3703121538376965
+          },
+          "2": {
+            "polyhedra": 2745,
+            "convex_pct": 40.87431693989071,
+            "solidity_mean": 0.9022719371976222,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7959003606842414,
+            "edge_ratio_mean": 0.31229840563419375
+          },
+          "3": {
+            "polyhedra": 1950,
+            "convex_pct": 8.871794871794872,
+            "solidity_mean": 0.8516114144282195,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.6083101629670252,
+            "edge_ratio_mean": 0.26839025267852307
+          },
+          "4": {
+            "polyhedra": 1254,
+            "convex_pct": 0.8771929824561403,
+            "solidity_mean": 0.7941215458299328,
+            "kernel_rate": 98.56459330143541,
+            "kernel_ratio_mean": 0.4137238352115591,
+            "edge_ratio_mean": 0.23190270753409156
+          },
+          "5": {
+            "polyhedra": 872,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.7490271482123287,
+            "kernel_rate": 96.6743119266055,
+            "kernel_ratio_mean": 0.260811255041162,
+            "edge_ratio_mean": 0.2150368111480389
+          },
+          "6": {
+            "polyhedra": 556,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.7133388660276535,
+            "kernel_rate": 91.18705035971223,
+            "kernel_ratio_mean": 0.16574682670606558,
+            "edge_ratio_mean": 0.19210529599574214
+          },
+          "7": {
+            "polyhedra": 342,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6824805944552318,
+            "kernel_rate": 82.16374269005848,
+            "kernel_ratio_mean": 0.09642943348108536,
+            "edge_ratio_mean": 0.17367204170578152
+          },
+          "8": {
+            "polyhedra": 229,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6534992064855785,
+            "kernel_rate": 78.16593886462883,
+            "kernel_ratio_mean": 0.06925882519009062,
+            "edge_ratio_mean": 0.16663708220622445
+          },
+          "9": {
+            "polyhedra": 136,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6197583690738541,
+            "kernel_rate": 60.294117647058826,
+            "kernel_ratio_mean": 0.03408621836090248,
+            "edge_ratio_mean": 0.14545122203372535
+          },
+          "10": {
+            "polyhedra": 73,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5877356731744221,
+            "kernel_rate": 41.0958904109589,
+            "kernel_ratio_mean": 0.0101261456646737,
+            "edge_ratio_mean": 0.13479835043955357
+          },
+          "11": {
+            "polyhedra": 48,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.603980218541917,
+            "kernel_rate": 29.166666666666668,
+            "kernel_ratio_mean": 0.010390295658206006,
+            "edge_ratio_mean": 0.14750694483568133
+          },
+          "12": {
+            "polyhedra": 33,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5121872576335404,
+            "kernel_rate": 15.151515151515152,
+            "kernel_ratio_mean": 0.0025098625420058125,
+            "edge_ratio_mean": 0.1236274594067969
+          },
+          "13": {
+            "polyhedra": 26,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5409858450731564,
+            "kernel_rate": 15.384615384615385,
+            "kernel_ratio_mean": 0.0019168306255586479,
+            "edge_ratio_mean": 0.11478818051833588
+          },
+          "14": {
+            "polyhedra": 15,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.4961533084249084,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.10344806087344653
+          },
+          "15": {
+            "polyhedra": 7,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.4352403567070013,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.060763810981097156
+          },
+          "16": {
+            "polyhedra": 9,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.4422744047201469,
+            "kernel_rate": 11.11111111111111,
+            "kernel_ratio_mean": 0.002081826829059054,
+            "edge_ratio_mean": 0.08970208648432255
+          },
+          "17": {
+            "polyhedra": 3,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5689760210082434,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.12657358976523725
+          },
+          "18": {
+            "polyhedra": 3,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5779891213831441,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.10613844940823718
+          },
+          "19": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6024037242964635,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.12752824303591562
+          },
+          "20": {
+            "polyhedra": 2,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.36987360492531907,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.057950284727549026
+          },
+          "24": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5834418522902451,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.15381561136634653
+          }
+        },
+        "read_time_s": 0.8051319000001058,
+        "build_time_s": 2.350448900000174,
+        "metrics_time_s": 53.92388230000006
+      },
+      {
+        "algorithm": "edge no merge",
+        "polyhedra": 19341,
+        "reduction_pct": 41.65434854746749,
+        "tetra_rate": 31.699297113035083,
+        "tets_per_polyhedron_mean": 1.7139237888423555,
+        "tets_per_polyhedron_median": 1,
+        "tets_per_polyhedron_min": 1,
+        "tets_per_polyhedron_max": 7,
+        "faces_per_polyhedron_mean": 5.287523912931079,
+        "faces_per_polyhedron_min": 4,
+        "faces_per_polyhedron_max": 16,
+        "edge_ratio_mean": 0.39343519095258145,
+        "edge_ratio_min": 0.01588692945317206,
+        "edge_ratio_max": 0.8982445697137339,
+        "kernel_rate": 100.0,
+        "kernel_ratio_mean": 0.8814493188088028,
+        "kernel_ratio_min": 7.468502302369713e-05,
+        "solidity_mean": 0.9383658300520605,
+        "convex_pct": 72.25582958481981,
+        "area_index_mean": 1.0003962692517134,
+        "non_simple_polyhedra": 182,
+        "validate_errors": 0,
+        "non_manifold_polyhedra": 0,
+        "by_size": {
+          "1": {
+            "polyhedra": 10508,
+            "convex_pct": 100.0,
+            "solidity_mean": 1.0,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 1.0,
+            "edge_ratio_mean": 0.41961811163381507
+          },
+          "2": {
+            "polyhedra": 5341,
+            "convex_pct": 42.819696686013856,
+            "solidity_mean": 0.8760887194305345,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7857246973085696,
+            "edge_ratio_mean": 0.3718096264511798
+          },
+          "3": {
+            "polyhedra": 2368,
+            "convex_pct": 30.86993243243243,
+            "solidity_mean": 0.8371110208040417,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.6563684951923928,
+            "edge_ratio_mean": 0.3536313900300178
+          },
+          "4": {
+            "polyhedra": 827,
+            "convex_pct": 46.43288996372431,
+            "solidity_mean": 0.8744683432285094,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.715943320066735,
+            "edge_ratio_mean": 0.34321131618150075
+          },
+          "5": {
+            "polyhedra": 242,
+            "convex_pct": 26.03305785123967,
+            "solidity_mean": 0.8743460064060785,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.6871159196625389,
+            "edge_ratio_mean": 0.3201855846157023
+          },
+          "6": {
+            "polyhedra": 48,
+            "convex_pct": 4.166666666666667,
+            "solidity_mean": 0.8306643738148338,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.6149576995719598,
+            "edge_ratio_mean": 0.29239899373680617
+          },
+          "7": {
+            "polyhedra": 7,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6879754215839751,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.19856032963151313,
+            "edge_ratio_mean": 0.21324900577821967
+          }
+        },
+        "read_time_s": 1.1041485999999168,
+        "build_time_s": 0.2560136000001876,
+        "metrics_time_s": 81.9307417
+      },
+      {
+        "algorithm": "edge convexity",
+        "polyhedra": 11169,
+        "reduction_pct": 66.30667591782557,
+        "tetra_rate": 0.0,
+        "tets_per_polyhedron_mean": 2.9679469961500584,
+        "tets_per_polyhedron_median": 3,
+        "tets_per_polyhedron_min": 2,
+        "tets_per_polyhedron_max": 12,
+        "faces_per_polyhedron_mean": 7.404781090518399,
+        "faces_per_polyhedron_min": 6,
+        "faces_per_polyhedron_max": 18,
+        "edge_ratio_mean": 0.32775015437386734,
+        "edge_ratio_min": 0.01588692945317206,
+        "edge_ratio_max": 0.7493462788495849,
+        "kernel_rate": 99.87465305757006,
+        "kernel_ratio_mean": 0.7343162720653132,
+        "kernel_ratio_min": 0.0,
+        "solidity_mean": 0.8851943565254986,
+        "convex_pct": 34.488315874294926,
+        "area_index_mean": 0.9989708789842693,
+        "non_simple_polyhedra": 182,
+        "validate_errors": 0,
+        "non_manifold_polyhedra": 0,
+        "by_size": {
+          "2": {
+            "polyhedra": 4953,
+            "convex_pct": 45.44720371492025,
+            "solidity_mean": 0.8962627230928614,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.816282297400972,
+            "edge_ratio_mean": 0.3533438733844804
+          },
+          "3": {
+            "polyhedra": 3522,
+            "convex_pct": 31.090289608177173,
+            "solidity_mean": 0.8734069518931102,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7069938025608535,
+            "edge_ratio_mean": 0.3254659167807975
+          },
+          "4": {
+            "polyhedra": 1574,
+            "convex_pct": 23.37992376111817,
+            "solidity_mean": 0.8791387413057429,
+            "kernel_rate": 99.6823379923761,
+            "kernel_ratio_mean": 0.658824883117659,
+            "edge_ratio_mean": 0.28954471133005694
+          },
+          "5": {
+            "polyhedra": 646,
+            "convex_pct": 15.634674922600619,
+            "solidity_mean": 0.8823153556961708,
+            "kernel_rate": 99.53560371517028,
+            "kernel_ratio_mean": 0.5979415362382812,
+            "edge_ratio_mean": 0.28147900121745306
+          },
+          "6": {
+            "polyhedra": 285,
+            "convex_pct": 9.824561403508772,
+            "solidity_mean": 0.8816325860495907,
+            "kernel_rate": 98.94736842105263,
+            "kernel_ratio_mean": 0.560352839095339,
+            "edge_ratio_mean": 0.27998838117984093
+          },
+          "7": {
+            "polyhedra": 118,
+            "convex_pct": 5.932203389830509,
+            "solidity_mean": 0.8906714916171004,
+            "kernel_rate": 99.15254237288136,
+            "kernel_ratio_mean": 0.5208746822531928,
+            "edge_ratio_mean": 0.26218099230424147
+          },
+          "8": {
+            "polyhedra": 42,
+            "convex_pct": 2.380952380952381,
+            "solidity_mean": 0.8571828201061965,
+            "kernel_rate": 97.61904761904762,
+            "kernel_ratio_mean": 0.34412465323883107,
+            "edge_ratio_mean": 0.22972215722187508
+          },
+          "9": {
+            "polyhedra": 16,
+            "convex_pct": 6.25,
+            "solidity_mean": 0.8761379742236317,
+            "kernel_rate": 93.75,
+            "kernel_ratio_mean": 0.36051945442606625,
+            "edge_ratio_mean": 0.21634308201045957
+          },
+          "10": {
+            "polyhedra": 9,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.8850749519903103,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.4006818419069143,
+            "edge_ratio_mean": 0.1849243062520608
+          },
+          "11": {
+            "polyhedra": 3,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.8289345016088755,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.05410389381847236,
+            "edge_ratio_mean": 0.32512784821401736
+          },
+          "12": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.8302302521230899,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.08568600050379602,
+            "edge_ratio_mean": 0.17593206188782035
+          }
+        },
+        "read_time_s": 1.3796761000003244,
+        "build_time_s": 29.252049900000202,
+        "metrics_time_s": 59.05298619999985
+      }
+    ]
+  },
+  {
+    "mesh": "10000random",
+    "type": "random",
+    "params": {
+      "tetgen": "1.5.1",
+      "target_points": 10000,
+      "seed": 0
+    },
+    "points": 10000,
+    "tetrahedra": 66501,
+    "runs": [
+      {
+        "algorithm": "face are1",
+        "polyhedra": 18686,
+        "reduction_pct": 71.9011744184298,
+        "tetra_rate": 3.1382986722004182,
+        "tets_per_polyhedron_mean": 3.5588676014128224,
+        "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 1,
+        "tets_per_polyhedron_max": 25,
+        "faces_per_polyhedron_mean": 9.116878946805095,
+        "faces_per_polyhedron_min": 4,
+        "faces_per_polyhedron_max": 52,
+        "edge_ratio_mean": 0.2708178918852773,
+        "edge_ratio_min": 0.0020760635075351636,
+        "edge_ratio_max": 0.6948541672661077,
+        "kernel_rate": 95.58492989403831,
+        "kernel_ratio_mean": 0.5728993423235068,
+        "kernel_ratio_min": 0.0,
+        "solidity_mean": 0.8412979939887986,
+        "convex_pct": 24.906346997752326,
+        "area_index_mean": 1.0003256107236527,
+        "non_simple_polyhedra": 4904,
+        "validate_errors": 0,
+        "non_manifold_polyhedra": 142,
+        "by_size": {
+          "1": {
+            "polyhedra": 2087,
+            "convex_pct": 100.0,
+            "solidity_mean": 1.0000000000000013,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 1.0,
+            "edge_ratio_mean": 0.3714654994106474
+          },
+          "2": {
+            "polyhedra": 5453,
+            "convex_pct": 40.326425820649185,
+            "solidity_mean": 0.90277907769753,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7948794694763708,
+            "edge_ratio_mean": 0.3144826052346098
+          },
+          "3": {
+            "polyhedra": 3942,
+            "convex_pct": 8.777270421106037,
+            "solidity_mean": 0.851951441666383,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.6118218092310823,
+            "edge_ratio_mean": 0.2694948887204341
+          },
+          "4": {
+            "polyhedra": 2607,
+            "convex_pct": 0.728807057920982,
+            "solidity_mean": 0.8015118869452038,
+            "kernel_rate": 99.30955120828538,
+            "kernel_ratio_mean": 0.42316377233512575,
+            "edge_ratio_mean": 0.23923545109992697
+          },
+          "5": {
+            "polyhedra": 1681,
+            "convex_pct": 0.17846519928613921,
+            "solidity_mean": 0.7656313047277242,
+            "kernel_rate": 96.6686496133254,
+            "kernel_ratio_mean": 0.287382005388386,
+            "edge_ratio_mean": 0.21812561849943438
+          },
+          "6": {
+            "polyhedra": 1026,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.724925412320766,
+            "kernel_rate": 91.71539961013646,
+            "kernel_ratio_mean": 0.16800217409291612,
+            "edge_ratio_mean": 0.199956438729975
+          },
+          "7": {
+            "polyhedra": 688,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6916402623311191,
+            "kernel_rate": 82.99418604651163,
+            "kernel_ratio_mean": 0.10461557640300762,
+            "edge_ratio_mean": 0.1839090753604317
+          },
+          "8": {
+            "polyhedra": 413,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6727725618524832,
+            "kernel_rate": 74.33414043583535,
+            "kernel_ratio_mean": 0.06471883263679631,
+            "edge_ratio_mean": 0.16936915786924783
+          },
+          "9": {
+            "polyhedra": 286,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6416247197233801,
+            "kernel_rate": 63.63636363636363,
+            "kernel_ratio_mean": 0.03533493726321463,
+            "edge_ratio_mean": 0.16101079304638385
+          },
+          "10": {
+            "polyhedra": 155,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6342984799938185,
+            "kernel_rate": 54.83870967741935,
+            "kernel_ratio_mean": 0.020621911984267577,
+            "edge_ratio_mean": 0.15827745776017224
+          },
+          "11": {
+            "polyhedra": 130,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6069474098250185,
+            "kernel_rate": 34.61538461538461,
+            "kernel_ratio_mean": 0.006992111151556111,
+            "edge_ratio_mean": 0.14313915373283256
+          },
+          "12": {
+            "polyhedra": 81,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5983230667390891,
+            "kernel_rate": 28.395061728395063,
+            "kernel_ratio_mean": 0.0036390391994155988,
+            "edge_ratio_mean": 0.14148129904837517
+          },
+          "13": {
+            "polyhedra": 52,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5610572904645625,
+            "kernel_rate": 17.307692307692307,
+            "kernel_ratio_mean": 0.0009371142060325128,
+            "edge_ratio_mean": 0.1291800771133618
+          },
+          "14": {
+            "polyhedra": 21,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5705050254218557,
+            "kernel_rate": 9.523809523809524,
+            "kernel_ratio_mean": 0.0005431445673610857,
+            "edge_ratio_mean": 0.13477334940890867
+          },
+          "15": {
+            "polyhedra": 23,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.49525402404612345,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.1228303471754086
+          },
+          "16": {
+            "polyhedra": 14,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.4417826346427347,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.09992847445648373
+          },
+          "17": {
+            "polyhedra": 9,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.3772555167371244,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.05076338346870724
+          },
+          "18": {
+            "polyhedra": 6,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.4033998302476475,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.07204556277738895
+          },
+          "19": {
+            "polyhedra": 5,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5005259815272953,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.10152594173479614
+          },
+          "20": {
+            "polyhedra": 2,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5077983832190073,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.057343690438395975
+          },
+          "21": {
+            "polyhedra": 2,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.16017724280844953,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.026360688078807825
+          },
+          "22": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.47989823716233254,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.023190285874010494
+          },
+          "23": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.10123402163113378,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.013616288650219693
+          },
+          "25": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.04760580800497717,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.019077102700080794
+          }
+        },
+        "read_time_s": 1.8768621999997777,
+        "build_time_s": 4.499366999999893,
+        "metrics_time_s": 109.79938949999996
+      },
+      {
+        "algorithm": "edge no merge",
+        "polyhedra": 38490,
+        "reduction_pct": 42.12117111020886,
+        "tetra_rate": 30.963444158734454,
+        "tets_per_polyhedron_mean": 1.7277474668745127,
+        "tets_per_polyhedron_median": 1.0,
+        "tets_per_polyhedron_min": 1,
+        "tets_per_polyhedron_max": 8,
+        "faces_per_polyhedron_mean": 5.306936866718628,
+        "faces_per_polyhedron_min": 4,
+        "faces_per_polyhedron_max": 16,
+        "edge_ratio_mean": 0.39599177109698414,
+        "edge_ratio_min": 0.003742550110556773,
+        "edge_ratio_max": 0.9073556585029017,
+        "kernel_rate": 100.0,
+        "kernel_ratio_mean": 0.880303192845457,
+        "kernel_ratio_min": 4.3568276317900723e-05,
+        "solidity_mean": 0.9376364211829351,
+        "convex_pct": 72.2395427383736,
+        "area_index_mean": 1.0001621743960507,
+        "non_simple_polyhedra": 359,
+        "validate_errors": 0,
+        "non_manifold_polyhedra": 0,
+        "by_size": {
+          "1": {
+            "polyhedra": 20591,
+            "convex_pct": 100.0,
+            "solidity_mean": 1.0000000000000002,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 1.0,
+            "edge_ratio_mean": 0.4214964128695547
+          },
+          "2": {
+            "polyhedra": 10787,
+            "convex_pct": 43.20941874478539,
+            "solidity_mean": 0.8710075183081836,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.779901565347283,
+            "edge_ratio_mean": 0.37651325036517697
+          },
+          "3": {
+            "polyhedra": 4790,
+            "convex_pct": 33.298538622129435,
+            "solidity_mean": 0.8484148321481685,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.6749767451405024,
+            "edge_ratio_mean": 0.35706466421050004
+          },
+          "4": {
+            "polyhedra": 1763,
+            "convex_pct": 46.39818491208168,
+            "solidity_mean": 0.8755214868137792,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7087588238696618,
+            "edge_ratio_mean": 0.34584716383067493
+          },
+          "5": {
+            "polyhedra": 454,
+            "convex_pct": 29.73568281938326,
+            "solidity_mean": 0.9008121636514398,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7375843347184206,
+            "edge_ratio_mean": 0.33506291945487576
+          },
+          "6": {
+            "polyhedra": 93,
+            "convex_pct": 4.301075268817204,
+            "solidity_mean": 0.818153176113173,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.5852999881140135,
+            "edge_ratio_mean": 0.2760979305614307
+          },
+          "7": {
+            "polyhedra": 10,
+            "convex_pct": 10.0,
+            "solidity_mean": 0.8887938302880544,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.6372596120810908,
+            "edge_ratio_mean": 0.2780977709274443
+          },
+          "8": {
+            "polyhedra": 2,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.8357090596077958,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.36125426885043377,
+            "edge_ratio_mean": 0.2986291754894628
+          }
+        },
+        "read_time_s": 2.6920616000002155,
+        "build_time_s": 0.6142500000000837,
+        "metrics_time_s": 138.59441479999987
+      },
+      {
+        "algorithm": "edge convexity",
+        "polyhedra": 22332,
+        "reduction_pct": 66.41855009699103,
+        "tetra_rate": 0.0,
+        "tets_per_polyhedron_mean": 2.977834497581945,
+        "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
+        "tets_per_polyhedron_max": 12,
+        "faces_per_polyhedron_mean": 7.413308257209386,
+        "faces_per_polyhedron_min": 6,
+        "faces_per_polyhedron_max": 20,
+        "edge_ratio_mean": 0.3314576948652338,
+        "edge_ratio_min": 0.003742550110556773,
+        "edge_ratio_max": 0.8519108470290725,
+        "kernel_rate": 99.88805301809063,
+        "kernel_ratio_mean": 0.7352075299806041,
+        "kernel_ratio_min": 0.0,
+        "solidity_mean": 0.8853977180386203,
+        "convex_pct": 34.50205982446713,
+        "area_index_mean": 0.9986422433067029,
+        "non_simple_polyhedra": 359,
+        "validate_errors": 0,
+        "non_manifold_polyhedra": 0,
+        "by_size": {
+          "2": {
+            "polyhedra": 9885,
+            "convex_pct": 44.56246838644411,
+            "solidity_mean": 0.8883433832417228,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.807479888904433,
+            "edge_ratio_mean": 0.3617390433249773
+          },
+          "3": {
+            "polyhedra": 6924,
+            "convex_pct": 32.32235701906413,
+            "solidity_mean": 0.8811219703978078,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7209840348142027,
+            "edge_ratio_mean": 0.32375334573673864
+          },
+          "4": {
+            "polyhedra": 3201,
+            "convex_pct": 24.86722899094033,
+            "solidity_mean": 0.8841283499220983,
+            "kernel_rate": 99.93751952514839,
+            "kernel_ratio_mean": 0.6726899605410542,
+            "edge_ratio_mean": 0.2941757231178329
+          },
+          "5": {
+            "polyhedra": 1362,
+            "convex_pct": 14.684287812041116,
+            "solidity_mean": 0.8917642592387518,
+            "kernel_rate": 99.70631424375918,
+            "kernel_ratio_mean": 0.6101600699016645,
+            "edge_ratio_mean": 0.28554049984436713
+          },
+          "6": {
+            "polyhedra": 598,
+            "convex_pct": 8.695652173913043,
+            "solidity_mean": 0.8771828455230779,
+            "kernel_rate": 99.49832775919732,
+            "kernel_ratio_mean": 0.5206991840609958,
+            "edge_ratio_mean": 0.27328990253863156
+          },
+          "7": {
+            "polyhedra": 213,
+            "convex_pct": 4.225352112676056,
+            "solidity_mean": 0.8939434380858869,
+            "kernel_rate": 99.06103286384976,
+            "kernel_ratio_mean": 0.4690673778313034,
+            "edge_ratio_mean": 0.2536694697748589
+          },
+          "8": {
+            "polyhedra": 96,
+            "convex_pct": 4.166666666666667,
+            "solidity_mean": 0.87962572815534,
+            "kernel_rate": 92.70833333333333,
+            "kernel_ratio_mean": 0.35396619727793344,
+            "edge_ratio_mean": 0.25600931746699745
+          },
+          "9": {
+            "polyhedra": 40,
+            "convex_pct": 2.5,
+            "solidity_mean": 0.8760143043270692,
+            "kernel_rate": 87.5,
+            "kernel_ratio_mean": 0.2909478135122788,
+            "edge_ratio_mean": 0.22202888985694916
+          },
+          "10": {
+            "polyhedra": 8,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.8739361253537228,
+            "kernel_rate": 87.5,
+            "kernel_ratio_mean": 0.23055122220649735,
+            "edge_ratio_mean": 0.23754733235576408
+          },
+          "11": {
+            "polyhedra": 2,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.8630025485880518,
+            "kernel_rate": 50.0,
+            "kernel_ratio_mean": 0.20192467671210154,
+            "edge_ratio_mean": 0.2881041351566467
+          },
+          "12": {
+            "polyhedra": 3,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.8979245215685886,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.38247719940587194,
+            "edge_ratio_mean": 0.23279543773166136
+          }
+        },
+        "read_time_s": 2.5475956999998743,
+        "build_time_s": 53.7651321999997,
+        "metrics_time_s": 119.52474369999982
+      }
+    ]
+  },
+  {
+    "mesh": "50000random",
+    "type": "random",
+    "params": {
+      "tetgen": "1.5.1",
+      "target_points": 50000,
+      "seed": 0
+    },
+    "points": 50000,
+    "tetrahedra": 335790,
+    "runs": [
+      {
+        "algorithm": "face are1",
+        "polyhedra": 94554,
+        "reduction_pct": 71.841329402305,
+        "tetra_rate": 3.040888650644748,
+        "tets_per_polyhedron_mean": 3.551304016752332,
+        "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 1,
+        "tets_per_polyhedron_max": 37,
+        "faces_per_polyhedron_mean": 9.102269602555154,
+        "faces_per_polyhedron_min": 4,
+        "faces_per_polyhedron_max": 76,
+        "edge_ratio_mean": 0.2778637999659664,
+        "edge_ratio_min": 0.001664048505301214,
+        "edge_ratio_max": 0.8270163509348519,
+        "kernel_rate": 95.81297459652686,
+        "kernel_ratio_mean": 0.5763832389901019,
+        "kernel_ratio_min": 0.0,
+        "solidity_mean": 0.8449624099759694,
+        "convex_pct": 24.712862491274826,
+        "area_index_mean": 1.0006462046612454,
+        "non_simple_polyhedra": 24493,
+        "validate_errors": 0,
+        "non_manifold_polyhedra": 762,
+        "by_size": {
+          "1": {
+            "polyhedra": 10211,
+            "convex_pct": 100.0,
+            "solidity_mean": 0.9999999999999992,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 1.0,
+            "edge_ratio_mean": 0.37668069861566295
+          },
+          "2": {
+            "polyhedra": 27739,
+            "convex_pct": 40.55301200475864,
+            "solidity_mean": 0.9052789772355636,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7998104458918661,
+            "edge_ratio_mean": 0.3229139769974611
+          },
+          "3": {
+            "polyhedra": 20339,
+            "convex_pct": 8.845075962436699,
+            "solidity_mean": 0.853234306171102,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.6115140539744632,
+            "edge_ratio_mean": 0.27637073374962334
+          },
+          "4": {
+            "polyhedra": 13236,
+            "convex_pct": 0.7932910244786945,
+            "solidity_mean": 0.809050491200867,
+            "kernel_rate": 99.24448473859172,
+            "kernel_ratio_mean": 0.4346187745245291,
+            "edge_ratio_mean": 0.24636214574500268
+          },
+          "5": {
+            "polyhedra": 8319,
+            "convex_pct": 0.03606202668589975,
+            "solidity_mean": 0.767654021646584,
+            "kernel_rate": 97.07897583844212,
+            "kernel_ratio_mean": 0.28598987673941373,
+            "edge_ratio_mean": 0.22512852303487657
+          },
+          "6": {
+            "polyhedra": 5406,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.7323537367718065,
+            "kernel_rate": 91.56492785793563,
+            "kernel_ratio_mean": 0.17808626424086643,
+            "edge_ratio_mean": 0.20307405874836032
+          },
+          "7": {
+            "polyhedra": 3364,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.7038611711625928,
+            "kernel_rate": 84.7205707491082,
+            "kernel_ratio_mean": 0.10779443858825571,
+            "edge_ratio_mean": 0.1916275284719515
+          },
+          "8": {
+            "polyhedra": 2126,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6770814639530295,
+            "kernel_rate": 74.69426152398871,
+            "kernel_ratio_mean": 0.06161160343515346,
+            "edge_ratio_mean": 0.18088103150319634
+          },
+          "9": {
+            "polyhedra": 1364,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6535280996967958,
+            "kernel_rate": 63.41642228739003,
+            "kernel_ratio_mean": 0.037090665160297784,
+            "edge_ratio_mean": 0.17132844060325664
+          },
+          "10": {
+            "polyhedra": 870,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6363773249077108,
+            "kernel_rate": 51.37931034482759,
+            "kernel_ratio_mean": 0.020246481024796696,
+            "edge_ratio_mean": 0.1586390476936517
+          },
+          "11": {
+            "polyhedra": 549,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.6140429987222483,
+            "kernel_rate": 37.15846994535519,
+            "kernel_ratio_mean": 0.009758581321077936,
+            "edge_ratio_mean": 0.14985471903827063
+          },
+          "12": {
+            "polyhedra": 361,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5945496177157495,
+            "kernel_rate": 29.6398891966759,
+            "kernel_ratio_mean": 0.006342644418203449,
+            "edge_ratio_mean": 0.14055687057804245
+          },
+          "13": {
+            "polyhedra": 210,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5855117786594961,
+            "kernel_rate": 21.904761904761905,
+            "kernel_ratio_mean": 0.00288763899049669,
+            "edge_ratio_mean": 0.1364309664404733
+          },
+          "14": {
+            "polyhedra": 143,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5522560635211412,
+            "kernel_rate": 12.587412587412587,
+            "kernel_ratio_mean": 0.000832661994221092,
+            "edge_ratio_mean": 0.12828678760879356
+          },
+          "15": {
+            "polyhedra": 104,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.535657244892226,
+            "kernel_rate": 11.538461538461538,
+            "kernel_ratio_mean": 0.0010918293705974589,
+            "edge_ratio_mean": 0.1189592722036673
+          },
+          "16": {
+            "polyhedra": 59,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5152034474229168,
+            "kernel_rate": 8.474576271186441,
+            "kernel_ratio_mean": 0.00019609633773851306,
+            "edge_ratio_mean": 0.12769720410119356
+          },
+          "17": {
+            "polyhedra": 50,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5196378683388533,
+            "kernel_rate": 2.0,
+            "kernel_ratio_mean": 0.00010109803859475454,
+            "edge_ratio_mean": 0.11993757277850958
+          },
+          "18": {
+            "polyhedra": 32,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.4676378128751806,
+            "kernel_rate": 3.125,
+            "kernel_ratio_mean": 1.8026343035522835e-05,
+            "edge_ratio_mean": 0.1104194742215523
+          },
+          "19": {
+            "polyhedra": 24,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.47266611158275706,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.11106886424141993
+          },
+          "20": {
+            "polyhedra": 14,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.5155485117774005,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.11478621352937624
+          },
+          "21": {
+            "polyhedra": 12,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.41139323523532784,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.07501948667932563
+          },
+          "22": {
+            "polyhedra": 6,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.4242698087009868,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.055613088357629965
+          },
+          "23": {
+            "polyhedra": 2,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.4897691810061496,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.1763485373681227
+          },
+          "24": {
+            "polyhedra": 5,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.3132407828843545,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.05916112974083872
+          },
+          "25": {
+            "polyhedra": 3,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.4965901517740722,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.05478356446594007
+          },
+          "26": {
+            "polyhedra": 2,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.48287854110986544,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.11441793397694079
+          },
+          "29": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.02102044069658106,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.0023884626804720433
+          },
+          "31": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.12088360272174395,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.01830917657226854
+          },
+          "34": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.02171485581074386,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.00598577465105517
+          },
+          "37": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.041767281524062665,
+            "kernel_rate": 0.0,
+            "kernel_ratio_mean": 0.0,
+            "edge_ratio_mean": 0.006087141290762789
+          }
+        },
+        "read_time_s": 13.521257599999899,
+        "build_time_s": 23.65591859999995,
+        "metrics_time_s": 572.9810023999999
+      },
+      {
+        "algorithm": "edge no merge",
+        "polyhedra": 193434,
+        "reduction_pct": 42.39435361386581,
+        "tetra_rate": 30.91753774680604,
+        "tets_per_polyhedron_mean": 1.735940941096188,
+        "tets_per_polyhedron_median": 1.0,
+        "tets_per_polyhedron_min": 1,
+        "tets_per_polyhedron_max": 11,
+        "faces_per_polyhedron_mean": 5.311651519381288,
+        "faces_per_polyhedron_min": 4,
+        "faces_per_polyhedron_max": 24,
+        "edge_ratio_mean": 0.40289054631636545,
+        "edge_ratio_min": 0.003942974391317749,
+        "edge_ratio_max": 0.9584691711396838,
+        "kernel_rate": 100.0,
+        "kernel_ratio_mean": 0.8807302591542788,
+        "kernel_ratio_min": 1.0879766129980554e-05,
+        "solidity_mean": 0.9378736158925405,
+        "convex_pct": 72.25772097976571,
+        "area_index_mean": 1.0000837333464436,
+        "non_simple_polyhedra": 1855,
+        "validate_errors": 0,
+        "non_manifold_polyhedra": 0,
+        "by_size": {
+          "1": {
+            "polyhedra": 103818,
+            "convex_pct": 100.0,
+            "solidity_mean": 0.9999999999999998,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 1.0,
+            "edge_ratio_mean": 0.42738912094226844
+          },
+          "2": {
+            "polyhedra": 52886,
+            "convex_pct": 42.34580040086223,
+            "solidity_mean": 0.8704120291865038,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.778311661284941,
+            "edge_ratio_mean": 0.3853140729358436
+          },
+          "3": {
+            "polyhedra": 24533,
+            "convex_pct": 34.23959564667998,
+            "solidity_mean": 0.8463832349147139,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.6761301750968713,
+            "edge_ratio_mean": 0.3641139723582199
+          },
+          "4": {
+            "polyhedra": 9049,
+            "convex_pct": 48.52469886175268,
+            "solidity_mean": 0.8839048457344205,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7267246975559583,
+            "edge_ratio_mean": 0.3570658597555839
+          },
+          "5": {
+            "polyhedra": 2588,
+            "convex_pct": 27.666151468315302,
+            "solidity_mean": 0.8936171243768081,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7216671107268839,
+            "edge_ratio_mean": 0.33119526872331334
+          },
+          "6": {
+            "polyhedra": 467,
+            "convex_pct": 10.278372591006423,
+            "solidity_mean": 0.8858808733715524,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.6546876584288986,
+            "edge_ratio_mean": 0.299549675820078
+          },
+          "7": {
+            "polyhedra": 85,
+            "convex_pct": 3.5294117647058822,
+            "solidity_mean": 0.8406330850675867,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.5031127849204258,
+            "edge_ratio_mean": 0.2590377796009908
+          },
+          "8": {
+            "polyhedra": 6,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.750434050507557,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.48192313478630366,
+            "edge_ratio_mean": 0.18739046037278173
+          },
+          "9": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.9121625091985001,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.6832826044718479,
+            "edge_ratio_mean": 0.12735294005022785
+          },
+          "11": {
+            "polyhedra": 1,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.0035249921284954424,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 2.951908461845398e-05,
+            "edge_ratio_mean": 0.1361070656147251
+          }
+        },
+        "read_time_s": 19.546464099999866,
+        "build_time_s": 4.243887500000255,
+        "metrics_time_s": 739.3463121
+      },
+      {
+        "algorithm": "edge convexity",
+        "polyhedra": 112220,
+        "reduction_pct": 66.58030316566902,
+        "tetra_rate": 0.0,
+        "tets_per_polyhedron_mean": 2.992247371235074,
+        "tets_per_polyhedron_median": 3.0,
+        "tets_per_polyhedron_min": 2,
+        "tets_per_polyhedron_max": 13,
+        "faces_per_polyhedron_mean": 7.4251470326145075,
+        "faces_per_polyhedron_min": 6,
+        "faces_per_polyhedron_max": 24,
+        "edge_ratio_mean": 0.33888144767892153,
+        "edge_ratio_min": 0.003942974391317749,
+        "edge_ratio_max": 0.8313049093973048,
+        "kernel_rate": 99.8930671894493,
+        "kernel_ratio_mean": 0.7324264361399833,
+        "kernel_ratio_min": 0.0,
+        "solidity_mean": 0.8842992516967313,
+        "convex_pct": 34.69256816966673,
+        "area_index_mean": 0.998551934787557,
+        "non_simple_polyhedra": 1855,
+        "validate_errors": 0,
+        "non_manifold_polyhedra": 0,
+        "by_size": {
+          "2": {
+            "polyhedra": 49241,
+            "convex_pct": 44.846774029771936,
+            "solidity_mean": 0.8886779219904486,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.8065223090112954,
+            "edge_ratio_mean": 0.36885097670531997
+          },
+          "3": {
+            "polyhedra": 34955,
+            "convex_pct": 32.40738091832356,
+            "solidity_mean": 0.8774824592895282,
+            "kernel_rate": 100.0,
+            "kernel_ratio_mean": 0.7163870593683475,
+            "edge_ratio_mean": 0.33331926795610395
+          },
+          "4": {
+            "polyhedra": 15794,
+            "convex_pct": 25.028491832341395,
+            "solidity_mean": 0.8821781445844901,
+            "kernel_rate": 99.8923641889325,
+            "kernel_ratio_mean": 0.6687148633506383,
+            "edge_ratio_mean": 0.3040649731031899
+          },
+          "5": {
+            "polyhedra": 7213,
+            "convex_pct": 15.804796894496048,
+            "solidity_mean": 0.8905016176250627,
+            "kernel_rate": 99.70885900457507,
+            "kernel_ratio_mean": 0.6137093091958745,
+            "edge_ratio_mean": 0.2885465276205955
+          },
+          "6": {
+            "polyhedra": 2997,
+            "convex_pct": 10.877544210877545,
+            "solidity_mean": 0.8897448666061141,
+            "kernel_rate": 99.36603269936603,
+            "kernel_ratio_mean": 0.5348100426645249,
+            "edge_ratio_mean": 0.27562172412611113
+          },
+          "7": {
+            "polyhedra": 1283,
+            "convex_pct": 5.767731878409976,
+            "solidity_mean": 0.8858794896441844,
+            "kernel_rate": 97.66173031956352,
+            "kernel_ratio_mean": 0.4591620109019572,
+            "edge_ratio_mean": 0.2562439698209145
+          },
+          "8": {
+            "polyhedra": 493,
+            "convex_pct": 5.476673427991886,
+            "solidity_mean": 0.8815618906528487,
+            "kernel_rate": 97.97160243407708,
+            "kernel_ratio_mean": 0.38892774279665027,
+            "edge_ratio_mean": 0.24411762009613627
+          },
+          "9": {
+            "polyhedra": 177,
+            "convex_pct": 0.5649717514124294,
+            "solidity_mean": 0.8708398841619096,
+            "kernel_rate": 94.91525423728814,
+            "kernel_ratio_mean": 0.30691819743253096,
+            "edge_ratio_mean": 0.23642011854056982
+          },
+          "10": {
+            "polyhedra": 44,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.8516765519512057,
+            "kernel_rate": 77.27272727272727,
+            "kernel_ratio_mean": 0.1775326088906597,
+            "edge_ratio_mean": 0.2274591644877094
+          },
+          "11": {
+            "polyhedra": 16,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.7912670554163349,
+            "kernel_rate": 87.5,
+            "kernel_ratio_mean": 0.12680444912320432,
+            "edge_ratio_mean": 0.20314263669783944
+          },
+          "12": {
+            "polyhedra": 5,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.8329213909199117,
+            "kernel_rate": 80.0,
+            "kernel_ratio_mean": 0.2022975824463426,
+            "edge_ratio_mean": 0.22474829635869215
+          },
+          "13": {
+            "polyhedra": 2,
+            "convex_pct": 0.0,
+            "solidity_mean": 0.8836252827020395,
+            "kernel_rate": 50.0,
+            "kernel_ratio_mean": 0.20196825340992575,
+            "edge_ratio_mean": 0.22195958773825575
+          }
+        },
+        "read_time_s": 23.26964500000031,
+        "build_time_s": 330.6770397999999,
+        "metrics_time_s": 644.5136725000002
+      }
+    ]
   }
 ]
